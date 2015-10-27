@@ -24,6 +24,8 @@ The app will comprise of three tables:
 
 If there are multiple options (ie multiple tuples for a particular QId in Answer Table) allow the user to select, else display the response (using ADes) and then the next question (using NextQId)
 
+![](http://1.bp.blogspot.com/-K-UPbeWWx9E/VWrprRKWGLI/AAAAAAAAGQw/QXpEWMQ2294/s1600/flashlight.png)
+
 ### Points Table Attributes
  This table would contain only two entries ie before entering the scenario and one after the scenario
 
@@ -32,3 +34,6 @@ If there are multiple options (ie multiple tuples for a particular QId in Answer
 3.    Invisibility: Int Invisibility Global Value
 4.    Healing: Int Global Int Value
 5.    Telepathy: Int Global Telepathy Value
+
+![Class Diagram](http://4.bp.blogspot.com/-9WdhsX-sYnk/VWsWqTZa-4I/AAAAAAAAGRA/Lc9R-CiXaXI/s1600/class_diagram.png)
+
