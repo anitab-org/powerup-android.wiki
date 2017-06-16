@@ -1,74 +1,86 @@
 # Kim
 ## Short Bio
 
-TBD
-
+I'm a rising sophomore at Duke University studying computer science and economics. I love designing minimalist and cute pieces and crafting flowy, beautiful experiences. I'm really interested in game dev, VR/AR, and mobile dev, and otherwise love cats, desserts, and League of Legends.
 
 ## Profile Links
 
-[Gmail]() | [My Blog]() | [GitHub]() | [LinkedIn]() | [Facebook]()
+[Gmail](mailto:kimberly.b.huynh@gmail.com) | [Personal Website](http://www.kimhuynh.net) | [GitHub](https://github.com/kimhwins) | [LinkedIn](https://www.linkedin.com/in/kimberly-b-huynh)
 
 ## GSoC17 Project Proposal
 
-TBD
+Redesign PowerUp's UI!
 
 ### Weekly Status Report for Week 1
 
 **What have you accomplished this week (list specific items accomplished)?**
 
-TBD
+_(includes a couple weeks preceding Week 1)_
+
+PowerUp:
+- Created 2 possible overarching color palettes
+- Designed 3 versions of the dialogue scenario UI
+- Made 4 sprites for NPC (Marco) in different styles
+- Completed game map
+- Completed school background
+
+Grace Hopper Conference app:
+- Conducted usability tests
 
 **What issues or roadblocks have you encountered this week?**
 
-TBD
+Since PowerUp was designed after testing different styles on middle school girls, it was hard for me move forward with any design involving sprites and color palette since I didn't know which ones would be preferred by our target audience. 
 
 **Have they been resolved, and if so, how?**
 
-TBD
+For now I've selected the more gender neutral color scheme (primary colors as light blue to medium blue, as opposed to pink and lavender) in line with our goal to not pigeon-hole players into traditionally feminine choices, and to accommodate any preferences and identities the players may have.
 
 **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
 
-TBD
+Without conducting tests on sample groups, it will be hard to know which style is preferred. We'll be testing sprite styles on family and friends in the coming weeks, and I'll be creating more drastically different styles for the choices.
 
 **Is further assistance necessary to resolve existing issues?**
 
-TBD
+Not until the testing stage.
 
 **What do you plan to accomplish next week?**
 
-TBD
+Minesweeper game UI.
 
 **How does your progress compare to your project schedule?**
 
-TBD
+I anticipated doing the avatar creation first, but May gave me tasks that were of highest priority, so it's difficult to compare my progress with my intended schedule (and so my schedule will continue to be a little disjointed compared to my proposal). That being said, looking solely at the time I allocated myself for each task, my progress matches my proposal timeline.
 
 ***
 ### Weekly Status Report for Week 2
 
 **What have you accomplished this week (list specific items accomplished)?**
 
-TBD
+- Redrew school's architecture on game map to look more easily identifiable
+- Added label for library on game map
+- Completed minesweeper mini game UI
 
 **What issues or roadblocks have you encountered this week?**
 
-TBD
+The minesweeper UI files weren't vectors since I made them in Photoshop, so there was a fear that they wouldn't scale well on larger devices. 
 
 **Have they been resolved, and if so, how?**
 
-TBD
+I created the UI based on the largest Android phone screen's dimensions right now, so I think they should be fine on all phones. I haven't heard of any issues so far. 
 
 **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
 
-TBD
+For the future, I'll be doing my best to create the UI in Illustrator instead (or create the UI with larger dimensions in Photoshop so scaling isn't an issue).
 
 **Is further assistance necessary to resolve existing issues?**
 
-TBD
+Possibly if my workflow is significantly affected by switching to Illustrator since I'm less familiar with its controls, but May offered to help me with any questions I have.
 
 **What do you plan to accomplish next week?**
 
-TBD
+- Sink to Swim UI
+- Pro/cons end screen for the Minesweeper game
 
 **How does your progress compare to your project schedule?**
 
-TBD
+The time allocated matches well.
