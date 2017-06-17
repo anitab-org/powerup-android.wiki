@@ -6,11 +6,11 @@ TBD
 
 ## Profile Links
 
-[Gmail]() | [My Blog]() | [GitHub]() | [LinkedIn]() | [Facebook]()
+[Gmail](sasachin04@gmail.com) | [My Blog](codingblazer.blogspot.in) | [GitHub](https://github.com/codingblazer) | [LinkedIn](https://www.linkedin.com/in/sachin-aggarwal-82794a81/) | [HackerRank](https://www.hackerrank.com/sasachin04?hr_r=1) | [Website](http://codingblazer.azurewebsites.net/) | [Play Store](https://play.google.com/store/apps/developer?id=Sachin+Aggarwal+and+Himanshu+Singhal) | [Facebook](https://www.facebook.com/Sachinaggarwal1996) | [Resume] ()
 
 ## GSoC17 Project Proposal
 
-TBD
+Please find my proposal [here](https://docs.google.com/document/d/1D6OP2k0m-ppLym2uviofZTI2kHwdJgyi_KNEL6qlfVM/edit?usp=sharing) 
 
 ### Weekly Status Report for Week 1
 
