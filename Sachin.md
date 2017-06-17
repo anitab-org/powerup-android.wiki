@@ -1,7 +1,7 @@
 # Sachin
 ## Short Bio
 
-I am a pre-final undergraduate at Maharaja Agrasen Institute of Technology, Delhi. I believe, there is huge relation between real life problems and a code snippet that we write. I am passionate about coding, designing, and developing things that are impactful. One thing I love more than programming is music, I simply can't resist it :-)
+I am a pre-final undergraduate at Maharaja Agrasen Institute of Technology, Delhi. I believe, there is a huge relation between real life problems and a code snippet that we write. I am passionate about coding, designing, and developing things that are impactful. One thing I love more than programming is music, which I simply can't resist  :-)
 
 ## Profile Links
 
