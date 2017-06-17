@@ -13,11 +13,11 @@ Please find my proposal [here](https://docs.google.com/document/d/1D6OP2k0m-ppLy
 
 ### Community Bonding Period 
 
-- Gathered requirements, tasks and modified the timeline with help of mentors.
+- Gathered requirements, tasks and modified the timeline with the help of mentors.
 - Revisited the codebase, understood some remaining parts and made notes for my understanding.
-- Added differences between the iOS and Android version for team, so we can bring them both in sync.
-- Had a 1-on-1 meetings with every Android Mentor to get to know them, their experience and expertise.
-- Had a multiple all-team meets (Android,iOS,Design) where we did team bonding activities, discussed project and finalised the future work.
+- Added differences between the iOS and Android version for the team, so we can bring both in sync.
+- Had a 1-on-1 meetings with every Android Mentor where I got to know them, their experience and expertise.
+- Had a multiple all-team meetings (Android,iOS,Design) where we did team bonding activities, discussed project and finalised the future work.
 
 ### Weekly Status Report for Week 1
 
