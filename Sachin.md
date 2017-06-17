@@ -1,8 +1,7 @@
 # Sachin
 ## Short Bio
 
-TBD
-
+I am a pre-final undergraduate at Maharaja Agrasen Institute of Technology, Delhi. I believe, there is huge relation between real life problems and a code snippet that we write. I am passionate about coding, designing, and developing things that are impactful. One thing I love more than programming is music, I simply can't resist it :-)
 
 ## Profile Links
 
