@@ -11,7 +11,16 @@ I am a pre-final undergraduate at Maharaja Agrasen Institute of Technology, Delh
 
 Please find my proposal [here](https://docs.google.com/document/d/1D6OP2k0m-ppLym2uviofZTI2kHwdJgyi_KNEL6qlfVM/edit?usp=sharing) 
 
+### Community Bonding Period 
+
+- Gathered requirements, tasks and modified the timeline with help of mentors.
+- Revisited the codebase, understood some remaining parts and made notes for my understanding.
+- Added differences between the iOS and Android version for team, so we can bring them both in sync.
+- Had a 1-on-1 meetings with every Android Mentor to get to know them, their experience and expertise.
+- Had a multiple all-team meets (Android,iOS,Design) where we did team bonding activities, discussed project and finalised the future work.
+
 ### Weekly Status Report for Week 1
+
 
 **What have you accomplished this week (list specific items accomplished)?**
 
