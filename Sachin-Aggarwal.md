@@ -54,7 +54,7 @@ I plan to add Home, Hospital, School and Library scenarios to the game.
 
 **How does your progress compare to your project schedule?**
 
-It's right on time.
+It's right on plan.
 
 ***
 ### Weekly Status Report for Week 2 (June 6 - June 13)
@@ -70,7 +70,7 @@ It's right on time.
 
 - While adding the content to the .csv file, all entries of database had to be separated by a comma. Some of the content that had to filled in this database had commas in them which resulted in wrong format. Since it was .csv file, there was no way to debug and took lot of time to figure out the mistake.
 
-- I was adding data into .csv file row-wise. At last row, I pressed enter which created a new line. This new blank line could not be read by database resulting in wrong format error. Since new line couldn't be seen at last and with no direct way to debug .csv file, identifying problem was very difficult.
+- I was adding data into .csv file row-wise. At last row, as usual I pressed enter which created a new line. This new blank line could not be read by database resulting in wrong format error. Since new line couldn't be seen at last and with no direct way to debug .csv file, identifying problem was very difficult.
 
 
 **Have they been resolved, and if so, how?**
@@ -83,11 +83,7 @@ Yes, I solved them all.
 
 **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
 
-No
-
 - The Issue for adding the Store Scenario was not needed. The issue was closed after discussing with mentors.
-
-No
 
 **Is further assistance necessary to resolve existing issues?**
 
@@ -99,4 +95,4 @@ I plan to work on Minesweeper Game for the next week.
 
 **How does your progress compare to your project schedule?**
 
-It's right on track.
+It's right on plan.
