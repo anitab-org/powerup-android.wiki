@@ -61,16 +61,16 @@ It's right on plan.
 
 **What have you accomplished this week (list specific items accomplished)?**
 
-- #389, #401 - Added 4 scenarios to the Game - Hospital Visit, Library Scenario, Home Scenario, Sex Scenario. I did this by converting the flowcharts into mappings as per database structure and filling them into database. 
+- #389, #401 - Added 4 scenarios to the Game - Hospital Visit, Library Scenario, Home Scenario, Sex Scenario. I did this by converting the flowcharts into mappings as per database structure and filling them into the database. 
 - #403 - Added Buttons to the Game Completion Screen for navigating to Store or Map.
 
 **What issues or roadblocks have you encountered this week?**
 
-- Some of the scenarios had too much content which was going out of the scope and there was no Scrollview in the layout. Scrollview was required only for upper half and not for Powers Bar on lower half. Now, Android scrollview can always have only one direct child. The problem was, current root was relative layout with views from upper and lower half linked to each other. I needed to take all upper half views and put them into one container and then apply Scrollview to it but this broke the relative links between upper and lower half views. This resulted in disoriented UI.   
+- Some of the scenarios had too much content which was going out of the scope and there was no Scrollview in the layout. Scrollview was required only for upper half and not for Powers Bar on the lower half. Now, Android scrollview can always have only one direct child. The problem was, the current root was a relative layout with views from upper and lower half linked to each other. I needed to take all upper half views and put them into one container and then apply Scrollview to it but this broke the relative links between upper and lower half views. This resulted in disoriented UI.   
 
-- While adding the content to the .csv file, all entries of database had to be separated by a comma. Some of the content that had to filled in this database had commas in them which resulted in wrong format. Since it was .csv file, there was no way to debug and took lot of time to figure out the mistake.
+- While adding the content to the .csv file, all entries of the database had to be separated by a comma. Some of the content that had to fill in this database had commas in them which resulted in the wrong format. Since it was .csv file, there was no way to debug and took a lot of time to figure out the mistake.
 
-- I was adding data into .csv file row-wise. At last row, as usual I pressed enter which created a new line. This new blank line could not be read by database resulting in wrong format error. Since new line couldn't be seen at last and with no direct way to debug .csv file, identifying problem was very difficult.
+- I was adding data into .csv file row-wise. At last row, as usual, I pressed enter which created a new line. This new blank line could not be read by database resulting in wrong format error. Since new line couldn't be seen at last and with no direct way to debug .csv file, the identifying problem was very difficult.
 
 
 **Have they been resolved, and if so, how?**
@@ -79,7 +79,7 @@ Yes, I solved them all.
 
 - I restructured the layout (which was huge) from scratch. Even here, it required a few iterations to achieve the older UI look.
 - I went through .csv data and found the mistake. I changed the content so as to remove commas from them.
-- I went through all the content multiple times with no success. I made function on database side to parse the incoming data and print it. There, I realised my mistake.
+- I went through all the content multiple times with no success. I made a function on database side to parse the incoming data and print it. There, I realized my mistake.
 
 **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
 
@@ -92,6 +92,56 @@ No
 **What do you plan to accomplish next week?**
 
 I plan to work on Minesweeper Game for the next week.
+
+**How does your progress compare to your project schedule?**
+
+It's right on plan.
+
+***
+### Weekly Status Report for Week 3 (June 13 - June 20)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+- Converted the whole project from Portrait mode to Landscape mode. 
+- Developed the Minesweeper Game from scratch. I made 2 versions of the game, one with 5 rounds and other a single round game where multiple mines can be opened. 
+- Added Animations to the game - Flip Animation when mines are opened, Explode animation when the game ends where all 25 mines will be removed by exiting in a random fashion, each from the different part of the screen (I used epicenter curve to achieve this). 
+- Randomized the game. Placement of mines will be random in every round.
+
+**What issues or roadblocks have you encountered this week?**
+
+- Minesweeper game had a lot of animations and I struggled with timings of these. Many times, animations were not executing due to their simultaneous execution.   
+- Since Minesweeper game has 25 mines which are 25 different ImageViews, there were 2 problems I faced -
+  - Laying out these 25 ImageViews without overlapping and at the same time, supporting all Android screen sizes. 
+  - Handling 25 onClick()s for these 25 ImageViews was not optimal. I had to find a way to generalize them.
+- The banner ImageViews were leading to OutofMemory Crash. It was not solved even after reducing the image size or increasing the memory heap size.
+- Minesweeper game had a lot of edge cases which needed to be handled - Disabling clicking in the background when Success/Failure banner is shown in the foreground, Ensuring all previous animations has finished before starting next, etc.
+
+**Have they been resolved, and if so, how?**
+
+Yes, I solved them all.
+
+- I played all animations in series i.e. Executing next animation when the previous animation ends.
+- After a lot of adjustments, I achieved the required layout. I handled onClick() of 25 ImageViews dynamically by the general solution. This reduced hundred of lines of code.
+- I used a combination of solutions - Reduced the pixels of Image (which was the break-through), reduced the size of the image, increased the memory heap size.
+- Handled them but I still need to brainstorm more edge cases.
+
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+No
+
+**Is further assistance necessary to resolve existing issues?**
+
+No 
+
+**What do you plan to accomplish next week?**
+
+- Add Continue Button, Description for each round of Minesweeper game getting the designs from the Design team.
+- Maintaining the state of the game when the focus of the app is shifted to other app or when the app is restarted.
+- Adding Score to the Minesweeper game and adding that to Karma Points, maintaining session history and 
+- Integrate the Minesweeper game with the project by placing it between the conversation and make required changes in the database.
+- Do Unit Tests, Regression Tests for the complete project and intensive manual testing of Minesweeper game.
+- Add Documentation for the Phase 1 Coding. 
 
 **How does your progress compare to your project schedule?**
 
