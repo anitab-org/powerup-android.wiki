@@ -84,3 +84,43 @@ Possibly if my workflow is significantly affected by switching to Illustrator si
 **How does your progress compare to your project schedule?**
 
 The time allocated matches well.
+
+***
+### Weekly Status Report for Week 3
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+- Completed Sink to Swim UI (missing gauge)
+- Uploaded game's finalized color palette and use cases
+- Created 3 versions of the "Continue" button for Minesweeper
+- Created pros & cons end screen for Minesweeper
+
+**What issues or roadblocks have you encountered this week?**
+
+The Vocabulary Match game UI should have been completed first according to its priority, but we were thinking about changing the UI theme to something more appropriate for our target audience.
+
+**Have they been resolved, and if so, how?**
+
+I had a design meeting that helped to redefine the theme as more hospital-related and relevant to the scenario that occurs before it (on puberty).
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+No.
+
+**Is further assistance necessary to resolve existing issues?**
+
+No.
+
+**What do you plan to accomplish next week?**
+
+- Vocabulary Match Game UI
+- Images for different contraceptive methods for Minesweeper
+- Add counter and score UI elements to Minesweeper
+- 9-patch version of the dialogue UI
+- Begin drafting avatar styles for testing
+- Home Button Android bug
+- Add gauge to Sink to Swim UI
+
+**How does your progress compare to your project schedule?**
+
+They match pretty well, although since there are multiple assets to be added to each minigame as we work on them, it's not such a linear timelines like my proposal was!
