@@ -1,4 +1,4 @@
-Attendance: Aanchal, Dhara, 
+Attendance: Aanchal, Dhara, May
 
 Updates: 
 Scenario --> Mini Games --> Skills Available
