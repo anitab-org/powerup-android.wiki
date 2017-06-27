@@ -11,7 +11,7 @@ I'm a rising sophomore at Duke University studying computer science and economic
 
 Redesign PowerUp's UI!
 
-### Weekly Status Report for Week 1
+### Weekly Status Report for Week 1 (May 30 - June 6)
 
 **What have you accomplished this week (list specific items accomplished)?**
 
@@ -52,7 +52,7 @@ Minesweeper game UI.
 I anticipated doing the avatar creation first, but May gave me tasks that were of highest priority, so it's difficult to compare my progress with my intended schedule (and so my schedule will continue to be a little disjointed compared to my proposal). That being said, looking solely at the time I allocated myself for each task, my progress matches my proposal timeline.
 
 ***
-### Weekly Status Report for Week 2
+### Weekly Status Report for Week 2 (June 6 - June 13)
 
 **What have you accomplished this week (list specific items accomplished)?**
 
@@ -86,7 +86,7 @@ Possibly if my workflow is significantly affected by switching to Illustrator si
 The time allocated matches well.
 
 ***
-### Weekly Status Report for Week 3
+### Weekly Status Report for Week 3 (June 13 - June 20)
 
 **What have you accomplished this week (list specific items accomplished)?**
 
@@ -126,7 +126,7 @@ No.
 They match pretty well, although since there are multiple assets to be added to each minigame as we work on them, it's not such a linear timelines like my proposal was!
 
 ***
-### Weekly Status Report for Week 4
+### Weekly Status Report for Week 4 (June 20 - June 27)
 
 **What have you accomplished this week (list specific items accomplished)?**
 
