@@ -124,3 +124,47 @@ No.
 **How does your progress compare to your project schedule?**
 
 They match pretty well, although since there are multiple assets to be added to each minigame as we work on them, it's not such a linear timelines like my proposal was!
+
+***
+### Weekly Status Report for Week 4
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+- Added gauge to Sink to Swim UI
+- Completed word tile ver. of Vocab Match UI
+- Uploaded 9-patch(?) versions of dialogue UI
+- Added birth control pill image for Minesweeper
+- Updated Minesweeper UI with score and try counter
+- Created 2 art style sketches for avatar
+- Fixed Home Button Android bug
+- Submitted PRs for design work thus far
+
+**What issues or roadblocks have you encountered this week?**
+
+I haven't used Github much before, so I struggled with submitting tidy PRs. My PRs also fail a Travis CI test.
+
+**Have they been resolved, and if so, how?**
+
+After some guidance from Dil and some internet scouring, I was able to submit clean PRs.
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+My PRs still fail the Travis CI test, so I'm still searching on how to fix that (and seeing if it's an actual issue).
+
+**Is further assistance necessary to resolve existing issues?**
+
+Possibly if this proves to be an issue--I'm not sure how a PR that just adds pictures to an outside folder could affect the build!
+
+**What do you plan to accomplish next week?**
+
+- No condom and abstinence images for Minesweeper
+- Create a mock changing try stars to a number for Minesweeper
+- Tutorial screen for Minesweeper
+- Different backgrounds for minigames (current ones have a lot of whitespace)
+- Add 3rd art style for avatar in a Shopkins/Funko POP style
+- Start coloring avatar sketches (pink & blue color schemes)
+- (If time:) Add different outfits/hair to the 3 art styles
+
+**How does your progress compare to your project schedule?**
+
+In my project schedule, I anticipated finishing a minigame in a shorter time--we're still adding things to Minesweeper! But I've been simultaneously moving forward on the other minigames so my progress ultimately fits my schedule I would think. 
