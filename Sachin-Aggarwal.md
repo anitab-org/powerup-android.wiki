@@ -146,3 +146,52 @@ No
 **How does your progress compare to your project schedule?**
 
 It's right on plan.
+
+***
+### Weekly Status Report for Week 3 (June 13 - June 20)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+- Added Score to the Minesweeper Game, Replaced Continue Button and Added new Animations - PopUP animation on Score, AlphaFade Animation on Continue Button and Activity, Greying out Animation on mines after round completion.
+- Added Description Screen for each round - Pros and Cons Screen.
+- It was decided to make Minesweeper Game scalable. I modified the codebase after changing the game architecture such that, we can change a number of rounds, backgrounds for each round, Description for each round, Success Rate for each round, etc from one constant class - PowerUpUtils. 
+- Maintained the state of the app if the user leaves the game without completing. Created a Session Database to keep track of Game Score, Game Round when the user left, etc.
+- Instead the Minesweeper Game between the conversation in Sex Scenario. This required breaking into the automated code of scenarios - changes in .csv file and database functions.
+- Learned Android Testing Frameworks - Junit, Mockito, and Robolectric.
+
+
+**What issues or roadblocks have you encountered this week?**
+
+- animtation
+- linking 
+
+**Have they been resolved, and if so, how?**
+
+Yes, I solved them all.
+
+- I played all animations in series i.e. Executing next animation when the previous animation ends.
+- After a lot of adjustments, I achieved the required layout. I handled onClick() of 25 ImageViews dynamically by the general solution. This reduced hundred of lines of code.
+- I used a combination of solutions - Reduced the pixels of Image (which was the break-through), reduced the size of the image, increased the memory heap size.
+- Handled them but I still need to brainstorm more edge cases.
+
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+No
+
+**Is further assistance necessary to resolve existing issues?**
+
+No 
+
+**What do you plan to accomplish next week?**
+
+- Add Continue Button, Description for each round of Minesweeper game getting the designs from the Design team.
+- Maintaining the state of the game when the focus of the app is shifted to other app or when the app is restarted.
+- Adding Score to the Minesweeper game and adding that to Karma Points, maintaining session history and 
+- Integrate the Minesweeper game with the project by placing it between the conversation and make required changes in the database.
+- Do Unit Tests, Regression Tests for the complete project and intensive manual testing of Minesweeper game.
+- Add Documentation for the Phase 1 Coding. 
+
+**How does your progress compare to your project schedule?**
+
+It's right on plan.
