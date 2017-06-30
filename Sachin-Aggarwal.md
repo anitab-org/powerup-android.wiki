@@ -148,7 +148,7 @@ No
 It's right on plan.
 
 ***
-### Weekly Status Report for Week 3 (June 13 - June 20)
+### Weekly Status Report for Week 4 (June 20 - June 27)
 
 **What have you accomplished this week (list specific items accomplished)?**
 
@@ -162,18 +162,15 @@ It's right on plan.
 
 **What issues or roadblocks have you encountered this week?**
 
-- animtation
-- linking 
+- The Greying out of mines Animation was first added by the iOS team and the same animation was not available in Android because there was no "white" property in Android.
+- While inserting the Minesweeper game into Sex Scenario, I encountered a bug which took a lot of time.
 
 **Have they been resolved, and if so, how?**
 
 Yes, I solved them all.
 
-- I played all animations in series i.e. Executing next animation when the previous animation ends.
-- After a lot of adjustments, I achieved the required layout. I handled onClick() of 25 ImageViews dynamically by the general solution. This reduced hundred of lines of code.
-- I used a combination of solutions - Reduced the pixels of Image (which was the break-through), reduced the size of the image, increased the memory heap size.
-- Handled them but I still need to brainstorm more edge cases.
-
+- I made a custom function to achieve this which will multiply the RGB values of the Mine Imageview color with Grey Color.
+- After debugging a lot, I found that earlier codebase was calling newQuestion() before calling updateScenario() function. The problem was not seen earlier because there was nothing between scenarios. But now, inserting Minesweeper game brought this mistake to the fore.
 
 **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
 
@@ -185,13 +182,12 @@ No
 
 **What do you plan to accomplish next week?**
 
-- Add Continue Button, Description for each round of Minesweeper game getting the designs from the Design team.
-- Maintaining the state of the game when the focus of the app is shifted to other app or when the app is restarted.
-- Adding Score to the Minesweeper game and adding that to Karma Points, maintaining session history and 
-- Integrate the Minesweeper game with the project by placing it between the conversation and make required changes in the database.
-- Do Unit Tests, Regression Tests for the complete project and intensive manual testing of Minesweeper game.
-- Add Documentation for the Phase 1 Coding. 
+- Adding Documentation for the complete Phase 1 work.
+- Learn Instrumentation, UI Testing Framework - Espresso Framework.
+- Add Unit Tests using Roboletric and Mockito, Manual UI testing on different devices, Instrumentation tests using Espresso.
+- Make Game Tehchnical Document.
+- Set Up Travis CI for builds, Cody Bot for code reviews after every new Pull Request.
 
 **How does your progress compare to your project schedule?**
 
-It's right on plan.
+Project Schedule was modified to make Minesweeper Game scalable and I was right on that schedule.
