@@ -23,6 +23,8 @@ I'm a rising sophomore at Duke University studying computer science and economic
 
 Redesign PowerUp's UI!
 
+## Phase 1
+
 ### Weekly Status Report for Week 1 (May 30 - June 6)
 
 **What have you accomplished this week (list specific items accomplished)?**
@@ -180,3 +182,47 @@ Possibly if this proves to be an issue--I'm not sure how a PR that just adds pic
 **How does your progress compare to your project schedule?**
 
 In my project schedule, I anticipated finishing a minigame in a shorter time--we're still adding things to Minesweeper! But I've been simultaneously moving forward on the other minigames so my progress ultimately fits my schedule I would think. 
+
+***
+
+## Phase 2 
+
+### Weekly Status Report for Week 5 (June 27 - July 4)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+- Added different color backgrounds for minigames
+- Created no condom and abstinence images for Minesweeper
+- Created mock with tries represented by a number instead of stars for Minesweeper
+- Completed tutorial screens for Minesweeper (tries as stars version)
+- Completed 3 image tiles for Vocab Match
+- Added 3rd art style for avatar testing
+- Created colored and b&w/lineart versions of the 3 art styles in 2 outfits: dress and sweater/jeans
+
+**What issues or roadblocks have you encountered this week?**
+
+Waiting to hear about which color background is preferred and whether tries are better represented by a number or stars! Also, my PRs still fail Travis CI tests since it can't find travis.yml and just uses the default setup (which is for ruby, not Android).
+
+**Have they been resolved, and if so, how?**
+
+We'll likely test the different backgrounds in user testing.
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+The mentors are looking at the Travis CI issue currently.
+
+**Is further assistance necessary to resolve existing issues?**
+
+No.
+
+**What do you plan to accomplish next week?**
+
+- Scenario backgrounds for hospital, library, and store
+- Grayscale versions of the buildings on the game map
+- Gather behavioral interview questions
+- Come up with a user testing plan with May for the avatars
+
+**How does your progress compare to your project schedule?**
+
+My progress matches well with the phase expectations/schedule!
+
