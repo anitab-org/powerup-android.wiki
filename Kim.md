@@ -1,4 +1,16 @@
 # Kim
+## Work Hours
+
+| Days  | Hours (EST) | Meeting | Tool |
+| ----- | ----------- | ------- | ---- |
+| Monday  | 12:00 - 17:00  | 1:1 May | Slack |
+| Tuesday  | 12:00 - 17:00 | All Teams PWR | Slack |
+| Wednesday  | 12:00 - 17:00 | N/A | Slack |
+| Thursday  | 12:00 - 17:00 | PWR Design | Slack |
+| Friday  | 12:00 - 17:00 | N/A | Slack |
+| Saturday  | 13:00 - 18:00 | N/A | Slack |
+| Sunday  | REST  | N/A | --- |
+
 ## Short Bio
 
 I'm a rising sophomore at Duke University studying computer science and economics. I love designing minimalist and cute pieces and crafting flowy, beautiful experiences. I'm really interested in game dev, VR/AR, and mobile dev, and otherwise love cats, desserts, and League of Legends.
