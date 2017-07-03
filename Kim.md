@@ -219,6 +219,7 @@ No.
 
 - Scenario backgrounds for hospital, library, and store
 - Grayscale versions of hospital, library, and school on the game map
+- Home button on the game map
 - Gather behavioral interview questions
 - Come up with a user testing plan with May for the avatars
 
