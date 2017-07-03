@@ -218,7 +218,7 @@ No.
 **What do you plan to accomplish next week?**
 
 - Scenario backgrounds for hospital, library, and store
-- Grayscale versions of the buildings on the game map
+- Grayscale versions of hospital, library, and school on the game map
 - Gather behavioral interview questions
 - Come up with a user testing plan with May for the avatars
 
