@@ -1,1 +1,1 @@
-The Game Design Document for Minesweeper Game can be found here - https://docs.google.com/document/d/1qgMpHZtj1_-o0sNtVdL4VY-YF1_qdnGTNBcym6n2nug/edit?usp=sharing
+The Game Design Document for Minesweeper Game can be found here - [Minesweeper Game Design Doc](https://docs.google.com/document/d/1qgMpHZtj1_-o0sNtVdL4VY-YF1_qdnGTNBcym6n2nug/edit?usp=sharing)
