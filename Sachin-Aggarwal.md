@@ -191,3 +191,50 @@ No
 **How does your progress compare to your project schedule?**
 
 Project Schedule was modified to make Minesweeper Game scalable and I was right on that schedule.
+
+
+***
+### Weekly Status Report for Week 5 (June 27 - June 4)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+- Learned Testing Framework - Espresso.
+- Added 34 unit tests for Minesweeper Game using Robolectric.
+- Added Game Design Document for Minesweeper Game.
+- Added new UI for Map Screen - ensured that it supports all screen sizes.
+- Configured Travis CI for the project and rebased every branch to avoid future conflicts.
+- Configured Codacy Bot which will be synched after approval from admin.
+- Added UI tests using Espresso Framework.
+- Filed new issues after testing app manually on different Android Devices. 
+
+**What issues or roadblocks have you encountered this week?**
+
+- I was stuck at unit testing of functions involving Animations. The Robolectric does synchronous testing and thus testing of functions containing Animations used to get finished before reaching statements after animation.
+- There were problems in setting up Travis CI - The gradlew permission was denied, the Travis needed to be added to all branches with same commit id to avoid future conflicts.
+- In adding Map UI, since elements are distributed randomly, the Relative layout was not able to support all screen sizes even after adding multiple dimension configurations. 
+
+**Have they been resolved, and if so, how?**
+
+Yes, I solved them all.
+
+- I asked for help from my mentor and on the Gsoc group of Systers. I was helped but it wasn't solved. Finally, I was able to solve it myself by adding a delay inside a while loop.
+- I added a command to change gradlew permission before every run of travis CI. To have same commit id for travis in all branches, I rebased all branches to avoid any future conflicts.
+- I replaced the relative layout completely by Linear Layout and after some modifications, it worked good with all screen sizes.
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+No
+
+**Is further assistance necessary to resolve existing issues?**
+
+No 
+
+**What do you plan to accomplish next week?**
+
+- Adding Backgrounds to various scenarios.
+- Adding background sounds to Minesweeper Game.
+- Work on Sink to Swim Game.
+
+**How does your progress compare to your project schedule?**
+
+I think, i am ahead of the schedule. It was planned to do testing and Documentation but I have also worked on Map UI addition and setting up codacy bot.
