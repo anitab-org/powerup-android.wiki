@@ -227,6 +227,7 @@ No.
 
 My progress matches well with the phase expectations/schedule!
 
+***
 ### Weekly Status Report for Week 5 (July 4 - July 11)
 
 **What have you accomplished this week (list specific items accomplished)?**
