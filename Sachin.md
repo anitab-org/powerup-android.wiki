@@ -194,7 +194,7 @@ Project Schedule was modified to make Minesweeper Game scalable and I was right 
 
 
 ***
-### Weekly Status Report for Week 5 (June 27 - June 4)
+### Weekly Status Report for Week 5 (June 27 - July 4)
 
 **What have you accomplished this week (list specific items accomplished)?**
 
@@ -238,3 +238,49 @@ No
 **How does your progress compare to your project schedule?**
 
 I think, i am ahead of the schedule. It was planned to do testing and Documentation but I have also worked on Map UI addition and setting up codacy bot.
+
+
+***
+### Weekly Status Report for Week 6 (July 4 - July 10)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+- Worked on developing the Sink to Swim Game - 
+Finalized the game flow with the iOS student.
+Completed the layout of the game that can support all screen sizes.
+Completed the game and added Animations, timer etc.
+
+- Solved issue #440 - Earlier, avatar elements were not properly aligned with each other and avatar doesn't scaled for all screen sizes. 
+
+**What issues or roadblocks have you encountered this week?**
+
+- While adding the timer, timer was lagging and skipping values. I tried placing timer inside another thread, placed all UI operations inside another thread but none helped. None of the answers on stackoverflow helped. I looked into many other open source projects who have used timer, but even exact clone of that timer didn't worked in our project.
+- Aligning the different elements of avatar properly was difficult because of different screen sizes. Correcting placements on one screen density didn't work on other. The main problem was that image assets were having extra padding which was creating problems in proper alignment.
+
+**Have they been resolved, and if so, how?**
+
+Yes, I solved them all.
+
+- Since same timer was working with other projects, i was sure problem that UI thread of our project is getting busy. I commented any other work in activity exceot setContentView() to set the layout and the timer. The timer was still lagging and skipping. Since only setContentView() was extra, i realized that layout must be to heavy to lead. After analysing properly, I realized that image assets were of very high pixel density and Android UI thread is busy converting high pixel images to low pixel. Thus I reduced the pixels of all images and then reduced their size using tinyPng and they worked fine. 
+- I made the proper alignments and placements for one screen size and then scaled all elements proportionally for any other sceen density. The trick was to scale every small element and by same proportion.
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+No
+
+**Is further assistance necessary to resolve existing issues?**
+
+No 
+
+**What do you plan to accomplish next week?**
+
+- Create a database for Sink to Swim Game to maintain the state of game even after closing the app.
+- Handle the lifecyle cases of Sink to Swim Game - timer should pause when call comes, timer should pause if app minimised, etc.
+- Add Documentation for the Sink to Swim Game.
+- Add Unit tests for the game.
+- Add the final game into PowerUp parent project. 
+- Add different backgrounds to the game.
+
+**How does your progress compare to your project schedule?**
+
+I am on schedule.
