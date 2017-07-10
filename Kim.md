@@ -13,7 +13,7 @@
 
 ## Short Bio
 
-I'm a rising sophomore at Duke University studying computer science and economics. I love designing minimalist and cute pieces and crafting flowy, beautiful experiences. I'm really interested in game dev, VR/AR, and mobile dev, and otherwise love cats, desserts, and League of Legends.
+I'm a rising sophomore at Duke University studying computer science and economics. I love designing minimalist and cute pieces and crafting flowy, beautiful experiences. I'm really interested in game dev, VR/AR, and mobile dev, and also love cats, desserts, and League of Legends!
 
 ## Profile Links
 
@@ -226,4 +226,40 @@ No.
 **How does your progress compare to your project schedule?**
 
 My progress matches well with the phase expectations/schedule!
+
+### Weekly Status Report for Week 5 (July 4 - July 11)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+- Emailed Emily & Finda about previous avatars
+- Completed scenario backgrounds for hospital, library, and store
+- Added score, checkmark, and x elements for Sink to Swim
+- Created grayscale versions of hospital, library, and school for game map
+- Added temporary home button to game map
+- Compiled a list of behavioral interview questions
+- Fixed PRs to pass Travis CI tests
+
+**What issues or roadblocks have you encountered this week?**
+
+I wasn't sure which order the buildings would be unlocked for the game map, so I was only able to create one map with all 3 buildings grayed out instead of different maps as the buildings were unlocked.
+
+**Have they been resolved, and if so, how?**
+
+No.
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+I'll be discussing this at the all team meeting!
+
+**Is further assistance necessary to resolve existing issues?**
+
+No.
+
+**What do you plan to accomplish next week?**
+
+TBA at meeting
+
+**How does your progress compare to your project schedule?**
+
+My progress has been faster than my project schedule. I anticipated spending a couple more days on these backgrounds.
 
