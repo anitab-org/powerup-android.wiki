@@ -246,11 +246,11 @@ I wasn't sure which order the buildings would be unlocked for the game map, so I
 
 **Have they been resolved, and if so, how?**
 
-No.
+Yes--I discussed this during our team meeting and was told that the buildings will unlock in clockwise order.
 
 **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
 
-I'll be discussing this at the all team meeting!
+No.
 
 **Is further assistance necessary to resolve existing issues?**
 
@@ -258,7 +258,10 @@ No.
 
 **What do you plan to accomplish next week?**
 
-TBA at meeting
+- New game maps that unlock buildings in clockwise order
+- Locks on grayed out buildings
+- Title screen and splash screen
+- (If time:) Tutorials for Sink to Swim and Vocab Match
 
 **How does your progress compare to your project schedule?**
 
