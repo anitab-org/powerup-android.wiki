@@ -1,4 +1,16 @@
 # Sachin
+
+## Work Hours
+| Days  | Hours (IST) | Meeting | Tool |
+| ----- | ----------- | ------- | ---- |
+| Monday  | 17:30 - 23:30  | N/A | Slack |
+| Tuesday  | 17:30 - 23:30 | PWR All Teams | Slack |
+| Wednesday  | 18:30 - 23:30 | 1:1 May (every 2 weeks) | Slack |
+| Thursday  | 18:30 - 23:30 | N/A | Slack |
+| Friday  | 18:30 - 23:30 | N/A | Slack |
+| Saturday  | 18:30 - 23:30 | N/A | Slack |
+| Sunday  | 18:30 - 23:30 | N/A | Slack |
+
 ## Short Bio
 
 I am a pre-final undergraduate at Maharaja Agrasen Institute of Technology, Delhi. I am passionate about coding, designing, and developing things that are impactful. I believe, there is a huge relation between real life problems and a code snippet that we write. One thing I love more than programming is music, which I simply can't resist  :-)
