@@ -86,19 +86,17 @@ Requirements
 **Meeting Leader:** Aanchal
 
 **• Design Updates (Kim)**
-- 
-- 
-- 
+- Completed backgrounds.
+- Completed map with greyed out stages (adding locks).
+- Minesweeper Tutorial screens.
 
 **• iOS Updates (Yu)**
-- 
-- 
-- 
+- Sink to Swim game almost complete!
+- Unit Tests and Documentation still to come.
 
 **• Android Updates (Sachin)**
-- 
-- 
-- 
+- Sink to Swim game almost complete!
+- Unit Tests and Documentation still to come.
 
 
 **Scrum Questions:**
