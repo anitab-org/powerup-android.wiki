@@ -76,3 +76,79 @@ Requirements
 • Background Sound for Minesweeper? (Let's move this to **Final Phase**.)
 
 • Should we wait for new avatar? Or fix the small issues? (Fix small issues with avatar.)
+
+
+
+### July 11th, 2017
+
+**Attendance:** Sachin, Aanchal, Kim, Yu, Jennifer, May
+
+**Meeting Leader:** Aanchal
+
+**• Design Updates (Kim)**
+- 
+- 
+- 
+
+**• iOS Updates (Yu)**
+- 
+- 
+- 
+
+**• Android Updates (Sachin)**
+- 
+- 
+- 
+
+
+**Scrum Questions:**
+
+**Yu:**
+• What do you plan to complete by the next meeting?
+- Sink to Swim Game (adding wobbly animation, ending scene)
+- Documentation for S to S
+- Unit Tests for S to S
+- Adding S to S on GDD
+
+• What is getting in your way?
+- Nothing.
+
+**Sachin:**
+• What do you plan to complete by the next meeting?
+- Calls interrupt the Game.
+- Documentation for S to S.
+- Unit Tests for S to S.
+- Adding all backgrounds from Kim.
+- Scenario Designs.
+
+• What is getting in your way?
+- Nothing.
+
+**Kim:**
+• What do you plan to complete by the next meeting?
+- Main Menu
+- Title Screen
+- Finishing the Map with locks.
+- Splash Screen (maybe)
+- Tutorials (maybe)
+
+• What is getting in your way?
+- Nothing.
+
+**May:**
+• What do you plan to complete by the next meeting?
+- UI/UX research packet for new Avatars.
+- Change Scenario Dialogue (based on the therapist's feedback).
+- Content for Mini Games (true/false).
+
+
+**Follow-Up Actions:**
+* Timer in S to S goes down.
+* S to S mini game is triggered by all endings.
+* When true/false is answered wrong, +0 points. No minus.
+* Sachin creates .apk for minesweeper including tutorial screens.
+* TEAM sends out .apk file for feedback.
+
+
+**Questions, Concerns, Feedback, Doubts, etc.**
+• Sink to Swim game's sinking doesn't quite make logical sense. Maybe switch to a leak in the boat? Then progress to boat flashing red? 
