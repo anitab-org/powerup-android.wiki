@@ -3,7 +3,7 @@
 ## Work Hours
 | Days  | Hours (IST) | Meeting | Tool |
 | ----- | ----------- | ------- | ---- |
-| Monday  | 17:30 - 23:30  | N/A | Slack |
+| Monday  | 17:30 - 23:30  | PWR Android Team | Slack |
 | Tuesday  | 17:30 - 23:30 | PWR All Teams | Slack |
 | Wednesday  | 18:30 - 23:30 | 1:1 May (every 2 weeks) | Slack |
 | Thursday  | 18:30 - 23:30 | N/A | Slack |
