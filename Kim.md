@@ -267,3 +267,44 @@ No.
 
 My progress has been faster than my project schedule. I anticipated spending a couple more days on these backgrounds.
 
+***
+### Weekly Status Report for Week 5 (July 11 - July 18)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+- Added game map versions with unlocked buildings for different stages of the game
+- Created a mock with locks on top of unavailable buildings for comparison for game map
+- Completed title screen and possible splash screens
+- Completed app icon/logo
+- Added scenario UI with faded stripes
+- Created text mocks with semibold and bold fonts for scenario UI
+- Updated home button (2 versions: star and starless)
+- Found [a list of camps](https://www.bostontechmom.com/parents-guide-50-stem-summer-camps-massachusetts/) to potentially conduct UX research on in Boston
+ 
+**What issues or roadblocks have you encountered this week?**
+
+None.
+
+**Have they been resolved, and if so, how?**
+
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+- Tutorial screens for Sink to Swim and Vocab Match
+- Living room scenario background for house
+
+More TBA at team meeting on Tues!
+
+**How does your progress compare to your project schedule?**
+
+My progress was a little delayed during the week due to unexpected family meetings, but I was able to get back on track!
+
