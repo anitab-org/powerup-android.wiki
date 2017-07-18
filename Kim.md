@@ -299,12 +299,16 @@ N/A
 
 **What do you plan to accomplish next week?**
 
-- Tutorial screens for Sink to Swim and Vocab Match
-- Living room scenario background for house
+- Clean up icon + scenario UI dialogue box
+- Flipped dialogue boxes for scenario UI
+- Replay button
+- Game over screen for Sink to Swim ("Game Complete," score, # of questions answered correctly and # of questions answered incorrectly, replay)
+- A couple mocks for choice UI for scenarios
 
-More TBA at team meeting on Tues!
+- (If time:) Tutorial screens for Sink to Swim and Vocab Match
+- (If time:) Living room scenario background for house
 
 **How does your progress compare to your project schedule?**
 
-My progress was a little delayed during the week due to unexpected family meetings, but I was able to get back on track!
+My progress was a little delayed during the week due to unexpected family gatherings, but I was able to get back on track!
 
