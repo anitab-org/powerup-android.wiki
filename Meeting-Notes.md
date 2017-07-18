@@ -150,3 +150,72 @@ Requirements
 
 **Questions, Concerns, Feedback, Doubts, etc.**
 • Sink to Swim game's sinking doesn't quite make logical sense. Maybe switch to a leak in the boat? Then progress to boat flashing red? 
+
+
+
+### July 18th, 2017
+
+**Attendance:** Sachin, Aanchal, Dhara, Dil, Ginny, Kim, Yu, Jennifer, May
+
+**Meeting Leader:** Dhara
+
+**• Design Updates (Kim)**
+- Finished a Home button.
+- Completed map elements, including greyed out stages.
+- Locks on stages.
+- New icon/logo.
+
+**• iOS Updates (Yu)**
+- Sink to Swim updated to count down.
+- Swinging boat motion included.
+- Simple Game Over screen added.
+
+**• Android Updates (Sachin)**
+- Sink to Swim game updated to count down.
+- Answering questions correctly brings boat up (balancing the sinking amount).
+
+
+**Scrum Questions:**
+
+**Yu:**
+• What do you plan to complete by the next meeting?
+- Vocab Matching Game.
+- Update UI elements (i.e. Splash Screen, icon, etc.)
+
+• What is getting in your way?
+- Nothing.
+
+**Sachin:**
+• What do you plan to complete by the next meeting?
+- Documentation for S to S.
+- Unit Tests for S to S.
+- Vocab Catch Game.
+
+• What is getting in your way?
+- UI elements (require a lot of resizing on accessories).
+
+**Kim:**
+• What do you plan to complete by the next meeting?
+- Game Over Screen (includes replay button)
+- Small fixes on UI elements in PRs
+- Tutorial for S to S, Tutorial for Vocab Match
+
+• What is getting in your way?
+- Nothing.
+
+**May:**
+• What do you plan to complete by the next meeting?
+- UI/UX research packet for new Avatars.
+- Change Scenario Dialogue (based on the therapist's feedback).
+- Content for Mini Games (true/false).
+
+
+**Follow-Up Actions:**
+* Sachin creates .apk for minesweeper including tutorial screens.
+* TEAM sends out .apk file for feedback.
+
+
+**Questions, Concerns, Feedback, Doubts, etc.**
+• What are we doing with the "powers" at the bottom?
+- Once we can finalize the dialogue, we can add points that populate the progress bars. (Final Phase)
+- "Using" the powers will have to wait until after GSoC.
