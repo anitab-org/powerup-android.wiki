@@ -296,3 +296,39 @@ No
 **How does your progress compare to your project schedule?**
 
 I am on schedule.
+
+### Weekly Status Report for Week 7 (July 10 - July 17)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+- Added Lifecycle handling for Swim to Sink Game.
+- Added all the newly designed backgrounds to PowerUp.
+- Added all the new UI elements in PowerUp.
+- Worked on Documentation of Minesweeper Game.
+- Solved some bugs in animation of Swim to Sink Game.
+- Solved the bug - Avatar elements were not properly aligned in final avatar screen.
+
+**What issues or roadblocks have you encountered this week?**
+
+- Solving the bug in Animation in Swim to Sink Game took time.
+- There was great difference in iOS and Android version. I was confused about what to include and what to not.
+
+**Have they been resolved, and if so, how?**
+
+Yes
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+I will discuss the Android and iOS differences in today's meeting.
+
+**Is further assistance necessary to resolve existing issues?**
+
+I will discuss the Android and iOS differences in today's meeting.
+
+**What do you plan to accomplish next week?**
+
+- Make changes in design after today's meet.
+- Work on Catch It Game.
+
+**How does your progress compare to your project schedule?**
+Yes
