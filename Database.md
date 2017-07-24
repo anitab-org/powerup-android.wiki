@@ -8,8 +8,8 @@ The app will comprise of three tables:
 
 ### Question Table Attributes
 1. QId: An Id unique to questions 
-2. QDes: Description of the question
-3. QAsker: Name of the asker eg Mom, Boyfriend etc
+2. ScenarioID: Id of the scenario
+3. QDes: Description of the question
 
 ### Answer Table Attributes
 
@@ -17,10 +17,11 @@ The app will comprise of three tables:
 2.    ADes: Answer Descriptions (Options: Eg "I am down")
 3.    QId: Foreign Key to Question Table
 4.    NextQId: Id of next question if this answer is selected
-5.    Strength: Relative integer value(positive/negative) which would be added to Global Strength value.
-6.    Invisibility: Relative integer value(positive/negative) which would be added to Global Invisibility value.
-7.    Healing: Relative integer value(positive/negative) which would be added to Global Healing value.
-8.    Telepathy: Relative integer value(positive/negative) which would be added to Global Telepathy value.
+5.    Points: Points earned on selecting the answer
+6.    Strength: Relative integer value(positive/negative) which would be added to Global Strength value.
+7.    Invisibility: Relative integer value(positive/negative) which would be added to Global Invisibility value.
+8.    Healing: Relative integer value(positive/negative) which would be added to Global Healing value.
+9.    Telepathy: Relative integer value(positive/negative) which would be added to Global Telepathy value.
 
 If there are multiple options (ie multiple tuples for a particular QId in Answer Table) allow the user to select, else display the response (using ADes) and then the next question (using NextQId)
 
