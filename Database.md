@@ -1,10 +1,15 @@
 
 ## DATABASE
 
-The app will comprise of three tables:
+The app will comprise of seven tables:
 * Question Table
 * Answer Table
 * Points Table
+* Avatar Table
+* Scenario Table
+* Clothes Table
+* Hair Table
+* Accessories Table
 
 ### Question Table Attributes
 1. QId: An Id unique to questions 
@@ -38,3 +43,62 @@ If there are multiple options (ie multiple tuples for a particular QId in Answer
 
 ![Class Diagram](http://4.bp.blogspot.com/-9WdhsX-sYnk/VWsWqTZa-4I/AAAAAAAAGRA/Lc9R-CiXaXI/s1600/class_diagram.png)
 
+### Avatar Table Attributes
+  This table would contain information about the avatar's current look
+
+1.    Id: Id for the avatar
+2.    Face: Id of face
+3.    Clothes: Id of clothes
+4.    Hair: Id of hair
+5.    Eyes: Id of eyes
+6.    Bag: Id of bag
+7.    Glasses: Id of glasses
+8.    Hat: Id of hat
+9.    Necklace: Id of necklace
+
+Initially the Id for face, clothes, hair and eyes is set to 1 and the Id for bag, glasses, hat and necklace is set to 0.
+
+### Scenario Table Attributes
+   This table would contain information about the current scenario
+
+1.    Id: Id for the scenario
+2.    ScenarioName: Name of the scenario
+3.    Timestamp: Timestamp for the scenario
+4.    Asker: Name of asker in the scenario
+5.    Avatar: Id of the avatar
+6.    FirstQID: Id of the first question in the scenario
+7.    Completed: Boolean representing if scenario is completed or not 
+8.    NextScenarioID: ID of the next scenario
+9.    Replayed: Boolean representing if scenario is replayed or not
+
+Initially, Completed and Replayed is set to 0. 
+
+### Clothes Table Attributes
+   This table would contain information about clothes
+
+1.    CID: Id for the cloth
+2.    Name: Name of the cloth
+3.    Points: Points required to purchase the cloth
+4.    Purchased: Boolean representing if cloth is purchased or not
+
+Initially, purchased is set to 0.
+
+### Hair Table Attributes
+   This table would contain information about hairstyle
+
+1.    HID: Id for the hairstyle
+2.    Name: Name of the hairstyle
+3.    Points: Points required to purchase the hairstyle
+4.    Purchased: Boolean representing if hairstyle is purchased or not
+
+Initially, purchased is set to 0. 
+
+### Accessories Table Attributes
+   This table would contain information about accessories
+
+1.    AID: Id for the accessory
+2.    Name: Name of the accessory
+3.    Points: Points required to purchase the accessory
+4.    Purchased: Boolean representing if accessory is purchased or not
+
+Initially, purchased is set to 0.
