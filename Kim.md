@@ -302,9 +302,8 @@ N/A
 - Clean up icon + scenario UI dialogue box
 - Flipped dialogue boxes for scenario UI
 - Replay button
-- Game over screen for Sink to Swim ("Game Complete," score, # of questions answered correctly and # of questions answered incorrectly, replay)
+- Game complete screen for Sink to Swim ("Game Complete," score, # of questions answered correctly and # of questions answered incorrectly, replay)
 - A couple mocks for choice UI for scenarios
-
 - (If time:) Tutorial screens for Sink to Swim and Vocab Match
 - (If time:) Living room scenario background for house
 
@@ -312,3 +311,42 @@ N/A
 
 My progress was a little delayed during the week due to unexpected family gatherings, but I was able to get back on track!
 
+***
+### Weekly Status Report for Week 5 (July 18 - July 25)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+- Cleaned up app icon and scenario dialogue box
+- Added isolated files for grayscale/color game map buildings and lock
+- Added flipped dialogue boxes (in the faded stripes style) depending on who speaks first 
+- Created replay button
+- Completed game complete screen for Sink to Swim
+- Created a mock for the choice UI for the scenarios
+- Completed tutorial screens for Sink to Swim
+ 
+**What issues or roadblocks have you encountered this week?**
+
+None.
+
+**Have they been resolved, and if so, how?**
+
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+- Tutorial screens for Vocab Match
+- Living room house background for scenarios
+
+More TBA at team meeting!
+
+**How does your progress compare to your project schedule?**
+
+I was on track with my progress.
