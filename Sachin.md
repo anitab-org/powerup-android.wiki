@@ -332,3 +332,54 @@ I will discuss the Android and iOS differences in today's meeting.
 
 **How does your progress compare to your project schedule?**
 Yes
+
+### Weekly Status Report for Week 8 (July 17 - July 24)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+- Completed the working prototype of Vocal Match Game - 
+1. Created Layout which support all screen sizes.
+2. Added the animations for translation of blocks.
+3. Made Game scalable by adding all control in PowerUpUtils
+4. Added the logic for matching the words with definition on their collision.
+
+**What issues or roadblocks have you encountered this week?**
+
+- I faced a problem in game. Some blocks which were translating were not drawn sometimes.
+- The simultaneous translating animation on multiple view objects lead to flickering somtimes.
+- For identifying a match, I had to change the complete logic of game twice.
+
+**Have they been resolved, and if so, how?**
+
+Yes
+- I tried following approaches - 
+1. Used Canvas for drawing of UIs. But still the problem existed.
+2. Used Canvas in combination with xml layout but problem still existed.
+3. Used different animation objects for all 3 blocks but still it didn't worked.
+3. Finally, debugged the animations extensively logging all intermediate information of animations by adding Animation listener and Updation listener on all 3 animation objects. Finally, found the problem was with random() function. It was good to know about the weird behaviour of random() function.
+
+- I tried following -
+1. Used android.animations instead of android.view.animation i.e used Property Animation instead of View Animation/ TranslateAnimation. I did so because new property animation has more hardware layers. It still didn't worked.
+2. Added a dummy animation of 1ms as suggested in one of stack overflow solutions in onAnimationEnd() but it didn't worked.
+3. Added a extra hardware layers myself and it worked.  
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+No
+
+**Is further assistance necessary to resolve existing issues?**
+
+No
+
+**What do you plan to accomplish next week?**
+
+- Add logic to pause game when lifecycle is interrupted like in case of phone call.
+- Add Vocab Match Game to the PowerUp Game.
+- Add Unit tests for Sink to Swim game.
+- Add unit tests for Vocal Match Game.
+- Make enhancements in Vocab Match Game after today's meeting discussions.
+- Add documentation for Sink to Swim Game, Vocal Match Game.
+- Send all pending PRs for UI changes, make improvement in UI changes and add more new UI elements designed by kim.
+
+**How does your progress compare to your project schedule?**
+Yes
