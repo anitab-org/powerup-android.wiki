@@ -342,10 +342,11 @@ N/A
 
 **What do you plan to accomplish next week?**
 
+- Change A, B, C to Lily, Sarah, and Emma for the avatar styles
+- Red + green stars for Vocab Match
 - Tutorial screens for Vocab Match
 - Living room house background for scenarios
-
-More TBA at team meeting!
+- Android bug
 
 **How does your progress compare to your project schedule?**
 
