@@ -351,3 +351,48 @@ N/A
 **How does your progress compare to your project schedule?**
 
 I was on track with my progress.
+
+***
+### Weekly Status Report for Week 5 (July 25 - Aug 1)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+- Changed A, B, C to Lily, Sarah, and Emma for the avatar styles
+- Obtained a couple responses for our UX research on the avatars
+- Created 7 new image tiles for Vocab Match
+- Added red and green stars to clipboards for Vocab Match
+- Completed tutorial screens for Vocab Match
+- Added first aid box to hospital background
+- Updated isolated game map building files with placement on map
+- Added game map with no buildings except for store
+- In progress: living room background
+ 
+**What issues or roadblocks have you encountered this week?**
+
+None.
+
+**Have they been resolved, and if so, how?**
+
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+- Scenario background for living room
+- Age phase 2 scenario backgrounds for school and library
+- Store UI?
+- Android bug
+- Progress on Android Udacity course
+
+More TBA at team meeting!
+
+**How does your progress compare to your project schedule?**
+
+I was on track with my progress.
