@@ -353,6 +353,9 @@ N/A
 I was on track with my progress.
 
 ***
+
+## Phase 3
+
 ### Weekly Status Report for Week 5 (July 25 - Aug 1)
 
 **What have you accomplished this week (list specific items accomplished)?**
@@ -386,12 +389,14 @@ N/A
 **What do you plan to accomplish next week?**
 
 - Scenario background for living room
-- Age phase 2 scenario backgrounds for school and library
-- Store UI?
+- Store UI
+- Start game screen/button for minigames
+- Add question to Sink to Swim tutorial screens
+- Continue button (arrow?) for tutorials
+- Talk to May about Sink to Swim end screen (show 5/10 instead of 5 correct and 5 incorrect?)
 - Android bug
 - Progress on Android Udacity course
-
-More TBA at team meeting!
+- ??? (need to ask May) Age phase 2 scenario backgrounds for school and library
 
 **How does your progress compare to your project schedule?**
 
