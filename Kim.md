@@ -401,3 +401,42 @@ N/A
 **How does your progress compare to your project schedule?**
 
 I was on track with my progress.
+
+***
+### Weekly Status Report for Week 5 (Aug 1 - Aug 8)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+- Completed living room scenario background
+- Added sample question to tutorial screens for Sink to Swim
+- Created "Start" button for minigames after tutorial screens
+- Completed store UI
+- Created mock of scenario completed screen and map button 
+- Fixed extra white space Android bug
+ 
+**What issues or roadblocks have you encountered this week?**
+
+For a time, I was stuck on the Android bug. I was looking at the scenario's xml in portrait mode and saw that the height was wrap_content, so I was stumped on why there was extra white space underneath the available answer options.
+
+**Have they been resolved, and if so, how?**
+
+Yes, I turned my preview device to landscape and it turns out the listview's height was set to a predetermined value. I had assumed that it wouldn't change between the orientations, but I was wrong!
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+- Update scenario completed screens with another line of text, avatar, share karma to facebook
+- Update Replay and Map buttons to be in the style of the Continue and Start buttons
+- Avatar base (5 skin colors, 5 eye colors)
+- Avatar shop items (5 hairstyles, 5 outfits, 5 accessories)
+
+**How does your progress compare to your project schedule?**
+
+I was on track with my progress.
