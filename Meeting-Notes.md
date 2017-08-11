@@ -219,3 +219,45 @@ Requirements
 • What are we doing with the "powers" at the bottom?
 - Once we can finalize the dialogue, we can add points that populate the progress bars. (Final Phase)
 - "Using" the powers will have to wait until after GSoC.
+
+
+### August 8th, 2017
+
+Demo- 
+1.    iOs
+Android- same as previous with scenario order changed
+Voted for the sink to swim 2nd UI as in pwr-gsoc channel channel.
+Questions- Aanchal – Documentation and Testing for all three games.
+
+2.    Kim
+Avatar- 3rd Avatar was chosen.
+Questions-
+Aanchal- to reduce emptiness in last screen and fill up– 
+Suggestions(All)-  include text like “Well played”, an avatar head, share score with facebook
+
+3.    Android-
+Change Replay button position
+Discussion on change of colours of buildings in map 
+Other confusions will be resolved with user
+
+Plans for Next Week-
+Sachin- No blockers
+-Unit test &doc vocab match
+-including new UI to app
+
+Yu-
+- updating UI elements
+-resolving some git hub issues
+
+Yu and Sachin-
+Resolve conflicts and differences in android and ios
+
+Kim- 
+Avatar
+Replay button and 
+Skin colours, outfits
+
+
+General Concerns- 
+Merge PRs on time
+Designs are really good.
