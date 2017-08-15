@@ -469,7 +469,9 @@ N/A
 **What do you plan to accomplish next week?**
 
 - Avatar shop items (outfits and accessories)
+- 2 more African American avatar hairstyles
 - Update scenario completed screens with another line of text, avatar, share karma to facebook
+- Any android bugs found
 
 **How does your progress compare to your project schedule?**
 
