@@ -471,6 +471,7 @@ N/A
 - Avatar shop items (outfits and accessories)
 - 2 more African American avatar hairstyles
 - Update scenario completed screens with another line of text, avatar, share karma to facebook
+- New "store" box without the buy button to be used in character customization for new game
 - Any android bugs found
 
 **How does your progress compare to your project schedule?**
