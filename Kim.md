@@ -440,3 +440,36 @@ N/A
 **How does your progress compare to your project schedule?**
 
 I was on track with my progress.
+
+***
+### Weekly Status Report for Week 5 (Aug 8 - Aug 15)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+- Completed all avatar required items (skin colors, religion, hairstyles, and eye colors) 
+- Updated Replay and Map buttons to be in the style of the Continue button for the continue screen after a finished scenario
+ 
+**What issues or roadblocks have you encountered this week?**
+
+N/A
+
+**Have they been resolved, and if so, how?**
+
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+- Avatar shop items (outfits and accessories)
+- Update scenario completed screens with another line of text, avatar, share karma to facebook
+
+**How does your progress compare to your project schedule?**
+
+According to the schedule I made in my proposal, I think I'm probably on schedule, but I overestimated my ability last week so I anticipated finishing more than I did!
