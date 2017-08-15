@@ -448,6 +448,7 @@ I was on track with my progress.
 
 - Completed all avatar required items (skin colors, religion, hairstyles, and eye colors) 
 - Updated Replay and Map buttons to be in the style of the Continue button for the continue screen after a finished scenario
+- Added About button to title screen
  
 **What issues or roadblocks have you encountered this week?**
 
