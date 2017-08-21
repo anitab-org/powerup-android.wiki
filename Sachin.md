@@ -428,3 +428,105 @@ No
 
 **How does your progress compare to your project schedule?**
 I am ahead of the schedule by good amount. I will be busy in coming weeks due to my college placemnents but I will try to remain ahead of the schedule.  
+
+### Weekly Status Report for Week 10 (July 31 - Aug 7)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+- Added all unit tests for Sink to Swim Game.
+- Added tutorials for Sink to Swim Game. Also added final ending screen for the game showing score, correct and incorrect answers.
+- Changed the condition for game ending - If questions get finished, game end now. Also, if timer finished or boat sinks, the game will end.
+- Refracted the code for UI additions done.
+- Added the support for all UI additons for *all* screen sizes - About Activity, Avatar, Avatar Selection Screen, Final Avatar Screen, Store Screens, Map Screen, Dressing Room, Karma Points, Skills Bar, Home Button, etc.
+- Added the new Map UI containing all the locks and grayed out building, made it scalable.
+- Added replay button in all scenarios and solved the crash bug in the replay button.
+- Removed the Redo button from all scenarios and it's all logical code.
+- Integrated Vocab Match Game with the PowerUp Parent Project.
+- Added game ending screen for the Vocab Match Game showing score, correct matched, etc.
+- Added a red and green star indicator animation for showing correct and wrong answer in Vocab Match Game.
+- Added 6 new tiles to the Vocab Match Game.
+- Optimised all image assets by reducing their pixel size and memory size using tools - tinypng. imageresizer.
+
+**What issues or roadblocks have you encountered this week?**
+
+- While adding the Vocab Match Game to PowerUp parent project, the changes in csv file were not reflected in the app.
+
+**Have they been resolved, and if so, how?**
+
+Yes, I searched it on stackoverflow and found the solution.
+It worked fine after reinstalling the app and clearing storage data of app as well.
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+No
+
+**Is further assistance necessary to resolve existing issues?**
+
+No
+
+**What do you plan to accomplish next week?**
+
+- Will add the logic for greying out the buildings and adding locks to map screen.
+- Will refract the code of Vocab Match Game, Add comments.
+- Will add splash screen, start activity screen and some new UI elements designed by kim.
+- If time available, i will try to add unit tests and documentation for the Vocab Match game.
+
+**How does your progress compare to your project schedule?**
+I am ahead of the schedule by good amount. I will be busy in coming weeks due to my college placemnents but I will try to remain ahead of the schedule.  
+
+### Weekly Status Report for Week 11 (Aug 7 - Aug 14)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+- Added the greyed out building with locks based on modified logic.
+- Designed graphically the locks with greyed out buildings in the background. Also made locks of proper size on all screen sizes.
+- Added Documentation for Vocab Match Game. 
+
+**What issues or roadblocks have you encountered this week?**
+
+None 
+
+**Have they been resolved, and if so, how?**
+
+NA
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+No
+
+**Is further assistance necessary to resolve existing issues?**
+
+No
+
+**What do you plan to accomplish next week?**
+
+Adding Splash Screen, Unit tests for Vocab Match Game, New Avatar Designs in NewAvatarActivity, FinalAvatarActicity and GameActivity, Remaking of Store with new Designs and elements, Adding App Icon, Adding Start Screen Designs with About Button,etc.
+
+
+**How does your progress compare to your project schedule?**
+  
+
+### Weekly Status Report for Week 12 (Aug 14 - Aug 21)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+
+**What issues or roadblocks have you encountered this week?**
+
+
+**Have they been resolved, and if so, how?**
+
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+No
+
+**Is further assistance necessary to resolve existing issues?**
+
+No
+
+**What do you plan to accomplish next week?**
+
+
+**How does your progress compare to your project schedule?**
+ 
