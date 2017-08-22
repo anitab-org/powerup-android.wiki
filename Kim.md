@@ -228,7 +228,7 @@ No.
 My progress matches well with the phase expectations/schedule!
 
 ***
-### Weekly Status Report for Week 5 (July 4 - July 11)
+### Weekly Status Report for Week 6 (July 4 - July 11)
 
 **What have you accomplished this week (list specific items accomplished)?**
 
@@ -268,7 +268,7 @@ No.
 My progress has been faster than my project schedule. I anticipated spending a couple more days on these backgrounds.
 
 ***
-### Weekly Status Report for Week 5 (July 11 - July 18)
+### Weekly Status Report for Week 7 (July 11 - July 18)
 
 **What have you accomplished this week (list specific items accomplished)?**
 
@@ -312,7 +312,7 @@ N/A
 My progress was a little delayed during the week due to unexpected family gatherings, but I was able to get back on track!
 
 ***
-### Weekly Status Report for Week 5 (July 18 - July 25)
+### Weekly Status Report for Week 8 (July 18 - July 25)
 
 **What have you accomplished this week (list specific items accomplished)?**
 
@@ -356,7 +356,7 @@ I was on track with my progress.
 
 ## Phase 3
 
-### Weekly Status Report for Week 5 (July 25 - Aug 1)
+### Weekly Status Report for Week 9 (July 25 - Aug 1)
 
 **What have you accomplished this week (list specific items accomplished)?**
 
@@ -403,7 +403,7 @@ N/A
 I was on track with my progress.
 
 ***
-### Weekly Status Report for Week 5 (Aug 1 - Aug 8)
+### Weekly Status Report for Week 10 (Aug 1 - Aug 8)
 
 **What have you accomplished this week (list specific items accomplished)?**
 
@@ -442,7 +442,7 @@ N/A
 I was on track with my progress.
 
 ***
-### Weekly Status Report for Week 5 (Aug 8 - Aug 15)
+### Weekly Status Report for Week 11 (Aug 8 - Aug 15)
 
 **What have you accomplished this week (list specific items accomplished)?**
 
@@ -477,3 +477,38 @@ N/A
 **How does your progress compare to your project schedule?**
 
 According to the schedule I made in my proposal, I think I'm probably on schedule, but I overestimated my ability last week so I anticipated finishing more than I did!
+
+***
+### Weekly Status Report for Week 12 (Aug 15 - Aug 22)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+- Cleaned up all skins and hairstyles
+- Added 2 more African American hairstyles
+- Completed 4 accessories and 4 outfits
+- Character customization box (but this was replaced with a box with a select button instead of buy)
+ 
+**What issues or roadblocks have you encountered this week?**
+
+N/A
+
+**Have they been resolved, and if so, how?**
+
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+- UI sections in game design document
+- Final report and presentation!
+
+**How does your progress compare to your project schedule?**
+
+My progress during GSoC has been further than my proposed project schedule! :)  
