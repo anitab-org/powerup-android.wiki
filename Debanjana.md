@@ -1,2 +1,5 @@
 Work Hours
-Days| Hours 
+
+| Days          | Hours         |
+| ------------- |-------------|
+|       |  |
