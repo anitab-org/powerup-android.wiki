@@ -4,6 +4,7 @@
 2. <a href="#goals">Goals and Objectives</a>
 3. <a href="#mechanics">Game Content and Mechanics</a>
 4. <a href="#diagram">Schematic Diagram of Game</a>
+5. <a href="#code">Code of Conduct</a>
 
 <a name="overview" />
 
@@ -60,4 +61,15 @@ might be considered “poor decision making”
 
 ![image](https://user-images.githubusercontent.com/24268711/33802948-ceeca5f6-dda9-11e7-8aed-4118831158cd.png)
 
-Learn more about [[How to Setup PowerUp]]
+<a name="code" />
+
+## Code of Conduct
+A primary goal of Systers is to be inclusive to the largest number of contributors, with the most varied and diverse backgrounds possible. As such, we are committed to providing a friendly, safe, and welcoming environment for all, regardless of gender, sexual orientation, ability, ethnicity, socioeconomic status, and religion (or lack thereof).
+
+See the full [Code of Conduct](https://github.com/systers/powerup-iOS/blob/master/code_of_conduct.md) and the [Reporting Guidelines](https://github.com/systers/powerup-iOS/blob/master/reporting_guidelines.md).
+
+
+
+***
+
+To get connected with Systers Community sign up at  [Systers Open Source Slack](http://systers.io/slack-systers-opensource/).
