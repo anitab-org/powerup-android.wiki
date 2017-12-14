@@ -9,3 +9,45 @@
 |    Friday   |  17:00 - 23:00 IST|
 |    Saturday   |  10:00 - 18:00 IST|
 |    Sunday   | 10:00 - 18:00 IST |
+
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+  
+## Work Report for Week 1 (Dec 5 - Dec 11)
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+**`What have you accomplished this week?`**    
+
+*(includes work done a couple of weeks preceding week 1)*   
+Avatar Customization:   
+• Hairstyle: African   
+• Dark Brown Eye Color   
+• Wheelchair for accessibility: 16 skin tones for avatar   
+• Face Masks: 3   
+• Headphones, Earphones: 6   
+• Clips: 6    
+
+Avatar Dress Customization:   
+• Hoodies, Blouses, Skirts, Joggers, Shirts, Rompers: 6 full-body, 22 top/bottom outfits   
+• Outfits for avatar on wheelchair: 10 outfits   
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`What issues or roadblocks have you encountered this week?`**   
+
+While completing the avatar on the wheelchair, I had difficulties in getting the correct feet position. Other than that, I was facing time management issues because I have my final semester exams going on.     
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`Have they been resolved, and if so, how?`**     
+
+Yes, I did feet study and with practice, I got the correct feet position for the avatar. I made a schedule to balance study time and work time over the week for this and the upcoming week. I'm sticking to my schedule and everything is treating me well.    
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`What do you plan to accomplish next week?`**    
+
+• High school avatar and relevant customizations for the same.   
+• Usability tests for the avatar on wheelchair and final review is required.   
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+
+**`How does your progress compare to your project schedule?`**    
+   
+I’m on schedule in terms of work expectations for the first week.   
+
+
