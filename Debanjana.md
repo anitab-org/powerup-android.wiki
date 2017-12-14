@@ -1,7 +1,8 @@
 ## About
 Hi, I'm Debanjana Haldar.   
 I'm working on UX/UI design for PowerUp Application.    
-I'm currently pursuing engineering in Kolkata, India. I'm on a quest to find the sweet spot at the intersection of design, technology and film. I love travelling and if I’m ever in your locality, you will find me at your nearest tea-house sipping away while [doodling](http://debanjanah.tumblr.com/tagged/doodles) or [rhyming words](https://medium.com/scribbles-from-beyond). If you ever want to geek out over something you’re passionate about or just philosophize uncertainty in general, shoot me an [email](mailto:debanjana.h@gmail.com)! I'm also available on [LinkedIn](https://www.linkedin.com/in/debanjanah/).
+I'm currently pursuing engineering in Kolkata, India. I'm on a quest to find the sweet spot at the intersection of design, technology and film. I love travelling and if I’m ever in your locality, you will find me at your nearest tea-house sipping away while [doodling](http://debanjanah.tumblr.com/tagged/doodles) or [rhyming words](https://medium.com/scribbles-from-beyond). If you ever want to geek out over something you’re passionate about or just philosophize uncertainty in general, shoot me an [email](mailto:debanjana.h@gmail.com)! I'm also available on [LinkedIn](https://www.linkedin.com/in/debanjanah/).   
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
 
 ## Work Hours
 
