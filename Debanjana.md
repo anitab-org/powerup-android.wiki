@@ -26,10 +26,10 @@ I'm currently pursuing engineering in Kolkata, India. I'm on a quest to find the
 Avatar Customization:   
 • Hairstyle: African   
 • Dark Brown Eye Color   
-• Wheelchair for accessibility: 16 skin tones for avatar   
 • Face Masks: 3   
 • Headphones, Earphones: 6   
 • Clips: 6    
+• Wheelchair for accessibility: 16 skin tones for avatar   
 
 Avatar Dress Customization:   
 • Hoodies, Blouses, Skirts, Joggers, Shirts, Rompers: 6 full-body, 22 top/bottom outfits   
