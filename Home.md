@@ -43,6 +43,8 @@ PowerUp is an initiative by the Systers, a community under Anita B.org with the 
 
 ## Game Content and Mechanics 
 
+To learn about the differences between the iOS app and Android app, see the [Differences Between iOS and Android](https://github.com/systers/powerup-iOS/wiki/Differences-Between-iOS-and-Android) page.
+
 #### Curriculum:
 * The game content is based on SEL Core Competencies which include the following: 
     * Self-Awareness
