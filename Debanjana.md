@@ -56,4 +56,32 @@ Yes, I did feet study and with practice, I got the correct feet position for the
    
 I’m on schedule in terms of work expectations for the first week.   
 
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+  
+## Work Report for Week 2 (Dec 12 - Dec 18)
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+**`What have you accomplished this week?`**    
+
+• High School avatar version   
+• New outfits for high school avatar: 10 outfits   
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`What issues or roadblocks have you encountered this week?`**   
+
+None.         
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`What do you plan to accomplish next week?`**    
+
+• NPCs and family members.   
+• Usability tests for the avatar and final review is required.   
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+
+**`How does your progress compare to your project schedule?`**    
+   
+I’m on schedule in terms of work expectations for the second week.
+
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+  
+## Work Report for Week 3 (Dec 19 - Dec 25)
 
