@@ -84,6 +84,94 @@ I’m on schedule in terms of work expectations for the second week.
 ![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
   
 ## Work Report for Week 3 (Dec 19 - Dec 25)
-## Work Report for Week 4 (Dec 26 - Jan 2)
-## Work Report for Week 5 (Jan 3 - Jan 9)
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+**`What have you accomplished this week?`**    
+  
+• NPCs - Avatar Family members - Father, Mother, Younger Sister, Older Sister   
+• 3 Skin Tones for each family member: 1 African American, 1 Indian/Hispanic, 1 White/Chinese   
+  
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
 
+**`What issues or roadblocks have you encountered this week?`**   
+
+.     
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`Have they been resolved, and if so, how?`**     
+
+.    
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`What do you plan to accomplish next week?`**    
+
+• Other NPCs.   
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+
+**`How does your progress compare to your project schedule?`**    
+   
+I’m on schedule in terms of work expectations for this week.   
+
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+  
+## Work Report for Week 4 (Dec 26 - Jan 2)
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+**`What have you accomplished this week?`**    
+
+• NPCs - Avatar Family members - Uncle, Aunt, Younger Brother, Older Brother   
+• 3 Skin Tones for each family member: 1 African American, 1 Indian/Hispanic, 1 White/Chinese   
+  
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`What issues or roadblocks have you encountered this week?`**   
+
+.     
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`Have they been resolved, and if so, how?`**     
+
+.    
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`What do you plan to accomplish next week?`**    
+
+• New wheelchair, work on improving the past reviewed designs.   
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+
+**`How does your progress compare to your project schedule?`**    
+   
+I’m on schedule in terms of work expectations for this week.   
+
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+  
+## Work Report for Week 5 (Jan 3 - Jan 9)
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+**`What have you accomplished this week?`**    
+
+• New Wheelchair for avatar   
+• Improvements on old wheelchair   
+• Shoes for avatar   
+  
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`What issues or roadblocks have you encountered this week?`**   
+
+.     
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`Have they been resolved, and if so, how?`**     
+
+.    
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`What do you plan to accomplish next week?`**    
+
+•    
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+
+**`How does your progress compare to your project schedule?`**    
+   
+.   
+
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+  
+## Work Report for Week 5 (Jan 10 - Jan 16)
