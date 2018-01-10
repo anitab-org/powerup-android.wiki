@@ -89,17 +89,7 @@ I’m on schedule in terms of work expectations for the second week.
   
 • NPCs - Avatar Family members - Father, Mother, Younger Sister, Older Sister   
 • 3 Skin Tones for each family member: 1 African American, 1 Indian/Hispanic, 1 White/Chinese   
-  
-![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
-
-**`What issues or roadblocks have you encountered this week?`**   
-
-.     
-![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
-
-**`Have they been resolved, and if so, how?`**     
-
-.    
+      
 ![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
 
 **`What do you plan to accomplish next week?`**    
@@ -124,17 +114,18 @@ I’m on schedule in terms of work expectations for this week.
 
 **`What issues or roadblocks have you encountered this week?`**   
 
-.     
+To improve the past designs, more research had to be done and more feedback had to be gathered to make the
+designs truly inclusive.     
 ![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
 
 **`Have they been resolved, and if so, how?`**     
 
-.    
+I received a lot of help from May in gathering feedback from people to understand the situation better and design accordingly. Reaching out to other Systers and getting feedback on improving the designs also helped a lot!    
 ![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
 
 **`What do you plan to accomplish next week?`**    
 
-• New wheelchair, work on improving the past reviewed designs.   
+• New wheelchair, work on improving the past designs.   
 ![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
 
 **`How does your progress compare to your project schedule?`**    
