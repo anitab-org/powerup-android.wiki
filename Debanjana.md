@@ -138,31 +138,157 @@ I’m on schedule in terms of work expectations for this week.
 ![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
 **`What have you accomplished this week?`**    
 
-• New Wheelchair for avatar   
-• Improvements on old wheelchair   
+• New Wheelchair for avatar (electric)   
+• Improvements on old wheelchair (non-electric)   
 • Shoes for avatar   
   
 ![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
 
 **`What issues or roadblocks have you encountered this week?`**   
 
-.     
+It was difficult to find a design for the new wheelchair which complied with latest chair designs and also looked affordable. Another issue was that the non-electric wheelchair design looked too big for the current avatar.     
 ![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
 
 **`Have they been resolved, and if so, how?`**     
 
-.    
+One solution is the have two wheelchair designs – electric and non-electric as options for the user to choose from. I worked on improving the old wheelchair design by changing the avatar body to wheelchair ratio.    
 ![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
 
 **`What do you plan to accomplish next week?`**    
 
-•    
+• Work on NPC avatars   
 ![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
 
 **`How does your progress compare to your project schedule?`**    
    
-.   
+I’m on schedule as per work expectations for this week.   
 
 ![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
   
-## Work Report for Week 5 (Jan 10 - Jan 16)
+
+## Work Report for Week 6 (Jan 10 - Jan 16)
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+**`What have you accomplished this week?`**    
+
+• Inclusive outfits for NPCs   
+• Improvements on NPC characters – new options for NPC characters 
+  
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`What issues or roadblocks have you encountered this week?`**   
+
+Creating limited number of outfits that are also inclusive are challenging.     
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`Have they been resolved, and if so, how?`**     
+
+Designing outfits that are common to various cultures resolves this.    
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`What do you plan to accomplish next week?`**    
+
+• Work on family avatars, other non-player items that are left   
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+
+**`How does your progress compare to your project schedule?`**    
+   
+I’m on schedule as per work expectations for this week.   
+
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+  
+
+## Work Report for Week 7 (Jan 17 - Jan 23)
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+**`What have you accomplished this week?`**    
+
+• Family portraits   
+• Shoes for high school avatar   
+• New accessibility options for avatar – crutches, hearing aids   
+  
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`What issues or roadblocks have you encountered this week?`**   
+
+Creating the accessibility elements in a single layer was not viable considering that the avatar has different outfit options.     
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`Have they been resolved, and if so, how?`**     
+
+The solution was to divide those items into layers which would be either above or below the outfit layer or both.    
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`What do you plan to accomplish next week?`**    
+
+• Mock UI screens for avatar family selection.   
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+
+**`How does your progress compare to your project schedule?`**    
+   
+I’m on schedule as per work expectations for this week.   
+
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+  
+
+## Work Report for Week8 (Jan 24 - Jan 30)
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+**`What have you accomplished this week?`**    
+
+• Mock UI screens for user onboarding   
+• Started going through code base and learning about integrating designs   
+  
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`What issues or roadblocks have you encountered this week?`**   
+
+Too many options for activity flow for avatar family selection.     
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`Have they been resolved, and if so, how?`**     
+
+May and Tanvi helped in improving the versions of UI designs. Received feedback from them and the community that made the designs more intuitive. The designs need to be tested for narrowing down options.    
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`What do you plan to accomplish next week?`**    
+
+• Conduct user tests   
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+
+**`How does your progress compare to your project schedule?`**    
+   
+I’m on schedule as per work expectations for this week.   
+
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+  
+
+## Work Report for Week 9 (Jan 31 – Feb 6)
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+**`What have you accomplished this week?`**    
+
+• Created click through prototype of onboarding versions   
+• Conducted user tests   
+• Got familiarized with the structure of the program/code base   
+  
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`What issues or roadblocks have you encountered this week?`**   
+
+Integrating new designs like the full body avatar is more difficult than I thought.     
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`Have they been resolved, and if so, how?`**     
+
+Not yet, working on it. Need to learn more about android programming.    
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`What do you plan to accomplish next week?`**    
+
+• Work on integrating designs.   
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+
+**`How does your progress compare to your project schedule?`**    
+   
+I’m on schedule as per work expectations for this week.   
+
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+  
+## Work Report for Week 10 (Feb 7 – Feb 13)
