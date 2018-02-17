@@ -297,7 +297,6 @@ I’m on schedule as per work expectations for this week.
 
 • User tests of prototype   
 • Integrated full body avatar, all new clothes   
-• Familiarized with the structure of the program/code base   
   
 ![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
 
