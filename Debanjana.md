@@ -266,7 +266,7 @@ I’m on schedule as per work expectations for this week.
 
 • Created click through prototype of onboarding versions   
 • Conducted user tests   
-• Got familiarized with the structure of the program/code base   
+• Familiarized with the structure of the program/code base   
   
 ![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
 
@@ -292,3 +292,37 @@ I’m on schedule as per work expectations for this week.
 ![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
   
 ## Work Report for Week 10 (Feb 7 – Feb 13)
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+**`What have you accomplished this week?`**    
+
+• User tests of prototype   
+• Integrated full body avatar, all new clothes   
+• Familiarized with the structure of the program/code base   
+  
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`What issues or roadblocks have you encountered this week?`**   
+
+Remote user testing is challenging. The full body avatar looks small and out of proportion as compared to the scenario UIs.     
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`Have they been resolved, and if so, how?`**     
+
+Preparing a questionnaire which leads to a direct answer was a solution. For the avatar/scenario situation, the scenario UIs need to be adjusted and redrawn to make it in proportion to the full body avatar.    
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`What do you plan to accomplish next week?`**    
+
+• Work on redrawing scenario UIs to be in proportion to the full body avatar.   
+• Integrate it.   
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+
+**`How does your progress compare to your project schedule?`**    
+   
+I’m on schedule as per work expectations for this week.   
+
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+  
+## Work Report for Week 10 (Feb 14 – Feb 20)
+## Work Report for Week 10 (Feb 21 – Feb 27)
+## Work Report for Week 10 (Feb 28 – Mar 5)
