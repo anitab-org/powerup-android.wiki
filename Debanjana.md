@@ -272,12 +272,12 @@ I’m on schedule as per work expectations for this week.
 
 **`What issues or roadblocks have you encountered this week?`**   
 
-Integrating new designs like the full body avatar is more difficult than I thought.     
+Integrating new designs like the full body avatar and wheelchair option is more difficult than I thought.     
 ![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
 
 **`Have they been resolved, and if so, how?`**     
 
-Not yet, working on it. Need to learn more about android programming.    
+Not yet, working on it. Learning more about android programming.    
 ![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
 
 **`What do you plan to accomplish next week?`**    
@@ -295,14 +295,14 @@ I’m on schedule as per work expectations for this week.
 ![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
 **`What have you accomplished this week?`**    
 
-• User tests of prototype   
+• User tests of prototype.   
 • Integrated full body avatar, all new clothes   
   
 ![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
 
 **`What issues or roadblocks have you encountered this week?`**   
 
-Remote user testing is challenging. The full body avatar looks small and out of proportion as compared to the scenario UIs.     
+Remote user testing is challenging. The full body avatar looks small and out of proportion as compared to the scenario background UIs.     
 ![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
 
 **`Have they been resolved, and if so, how?`**     
@@ -323,5 +323,34 @@ I’m on schedule as per work expectations for this week.
 ![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
   
 ## Work Report for Week 10 (Feb 14 – Feb 20)
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+**`What have you accomplished this week?`**    
+
+• Redrew scenario background UIs to make it in proportion to the full body avatar.   
+• Integrated it and all other accessories, fixed minor layout glitch.   
+  
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`What issues or roadblocks have you encountered this week?`**   
+
+Managing all the assets can be very time-consuming, especially checking and rechecking if all of them are integrated properly. There are a lot of outfits and accessories!     
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`Have they been resolved, and if so, how?`**     
+
+Needless to say, all I had to do was to keep focus! and listen to some good music while working, it always helps!    
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`What do you plan to accomplish next week?`**    
+
+• Mock UI screens for choosing accessibility options, College avatar, TBD.   
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+
+**`How does your progress compare to your project schedule?`**    
+   
+There were few revisions to the schedule. I've been able to stick to it.        
+
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+  
 ## Work Report for Week 10 (Feb 21 – Feb 27)
 ## Work Report for Week 10 (Feb 28 – Mar 5)
