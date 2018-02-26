@@ -1,12 +1,29 @@
 ![logo](https://user-images.githubusercontent.com/24268711/33803115-e8dfded4-ddad-11e7-92f6-973ce0659488.png)
 
-1. <a href="#overview">PowerUp - Overview</a>
+1. <a href="#mission">Mission</a>
+2. <a href="#code">Code of Conduct</a>
+3. <a href="#overview">PowerUp - Overview</a>
 2. <a href="#goals">Goals and Objectives</a>
 3. <a href="#mechanics">Game Content and Mechanics</a>
 4. <a href="#screenshots">Game Screenshots</a>
 5. <a href="#diagram">Schematic Diagram of Game</a>
 6. <a href="#documentation">Additional Documentation Sources</a>
-7. <a href="#code">Code of Conduct</a>
+
+<a name="mission" />
+
+## Mission
+Systers is an international community for all women involved in the technical aspects of computing. We welcome the participation of women technologists of all ages and at any stage of their studies or careers.  
+
+We engage our community by contributing to open source, collaborating with the global community, and learning/enhancing our coding skills.  We are committed to providing a safe, positive online community for our many volunteers that offer their skills, time, and commitment to our projects.
+
+In order to engage with the community, you can sign up on [Systers Open Source Slack](http://systers.io/slack-systers-opensource/).
+
+<a name="code" />
+
+## Code of Conduct
+A primary goal of Systers is to be inclusive to the largest number of contributors, with the most varied and diverse backgrounds possible. As such, we are committed to providing a friendly, safe, and welcoming environment for all, regardless of gender, sexual orientation, ability, ethnicity, socioeconomic status, and religion (or lack thereof).
+
+See the full [Code of Conduct](systers.io/code-of-conduct.html) and the [Reporting Guidelines](systers.io/reporting-guidelines.html).
 
 <a name="overview" />
 
@@ -107,14 +124,6 @@ might be considered “poor decision making”
 3. [PowerUp iOS Documentation 2015](https://docs.google.com/document/d/1WkhcVrUs-B_vlCBknNPYqxqc7_7wVrBF2pV0bKu_EiQ/edit)
 4. [PowerUp iOS Documentation 2016](https://docs.google.com/document/d/1N_-zmmjPn6D1H6wTdF4z66mFGT3af_FWbfGvLKkeY1w/edit)
 5. [PowerUp iOS Documentation 2017](https://docs.google.com/document/d/1-45bBWAL8oh5o_1bc42BXGDKTHlGrQW0PCN9gFtlt6U/edit)
-
-<a name="code" />
-
-## Code of Conduct
-A primary goal of Systers is to be inclusive to the largest number of contributors, with the most varied and diverse backgrounds possible. As such, we are committed to providing a friendly, safe, and welcoming environment for all, regardless of gender, sexual orientation, ability, ethnicity, socioeconomic status, and religion (or lack thereof).
-
-See the full [Code of Conduct](https://github.com/systers/powerup-iOS/blob/master/code_of_conduct.md) and the [Reporting Guidelines](https://github.com/systers/powerup-iOS/blob/master/reporting_guidelines.md).
-
 
 
 ***
