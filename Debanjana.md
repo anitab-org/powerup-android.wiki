@@ -399,5 +399,5 @@ Working towards possible positions and posture for college avatar as well as hig
 
 **`Have they been resolved, and if so, how?`**     
 
-A possible solution is to create different postures and positions and changing the postures of avatar mid game according to her emotions.    
+A possible solution is to create different postures and positions and changing the postures of avatar mid game according to her emotions. This provides scope for future work.    
   
