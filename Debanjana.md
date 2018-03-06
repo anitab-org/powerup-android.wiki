@@ -322,7 +322,7 @@ I’m on schedule as per work expectations for this week.
 
 ![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
   
-## Work Report for Week 10 (Feb 14 – Feb 20)
+## Work Report for Week 11 (Feb 14 – Feb 20)
 ![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
 **`What have you accomplished this week?`**    
 
@@ -352,5 +352,52 @@ There were few revisions to the schedule. I've been able to stick to it.
 
 ![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
   
-## Work Report for Week 10 (Feb 21 – Feb 27)
-## Work Report for Week 10 (Feb 28 – Mar 5)
+## Work Report for Week 12 (Feb 21 – Feb 27)
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+**`What have you accomplished this week?`**    
+
+• Worked on new inclusive accessories, shoes for avatar.   
+• Started working on assets for red-white-black theme for PowerUp.   
+• Fixed store room activity item lists bug.   
+  
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`What issues or roadblocks have you encountered this week?`**   
+
+From the feedback, the non player characters were looking inactive, they need to be more robust, and relatable.     
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`Have they been resolved, and if so, how?`**     
+
+I will be working on improving them next week!    
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`What do you plan to accomplish next week?`**    
+
+• Improving the NPCs, working on college avatar.   
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+
+**`How does your progress compare to your project schedule?`**    
+   
+There were few revisions to the schedule. I've been able to stick to it.        
+
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+  
+## Work Report for Week 13 (Feb 28 – Mar 5)
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)   
+**`What have you accomplished this week?`**    
+
+• Worked on designs for college avatar, improvements on past work.   
+• Worked on NPCs.   
+  
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`What issues or roadblocks have you encountered this week?`**   
+
+Working towards possible positions and posture for college avatar as well as high school avatar. Deciding upon one single expression/posture for the whole game might not provide the desired user experience. This provides scope for research and future work.     
+![](https://raw.githubusercontent.com/debanjanah/jk/master/10.png)
+
+**`Have they been resolved, and if so, how?`**     
+
+A possible solution is to create different postures and positions and changing the postures of avatar mid game according to her emotions.    
+  
