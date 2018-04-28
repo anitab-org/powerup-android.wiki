@@ -5,9 +5,9 @@
 | Days      | Hours (IST) | Meeting | Tool  |
 | --------- | ----------- | ------- | ----- |
 | Monday    | TBD         |         | Slack, TBD |
-| Tuesday   | TBD         |         | Slack, TBD |
+| Tuesday   | TBD         | Team Meeting | Slack, TBD |
 | Wednesday | TBD         |         | Slack, TBD |
-| Thursday  | TBD         | Team Meeting | Zoom, Slack |
+| Thursday  | TBD         |         | Zoom, Slack |
 | Friday    | TBD         |         | Slack, TBD |
 | Saturday  | TBD         |         | Slack, TBD |
 | Sunday    | TBD         |         | Slack, TBD |
