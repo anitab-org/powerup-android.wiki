@@ -18,7 +18,7 @@ I am a second year B.Tech student.
 
 ## Profile Links
 
-[Gmail](mailto:speedspeeder1@gmail.com) | [My Blog](mayankl.org) | [GitHub](https://github.com/lunayach) | [LinkedIn](https://www.linkedin.com/in/lunayach-mayank) | GSoC 2018 Proposal Link? | GSoC 2018 Finalized Timeline Link?
+[Gmail](mailto:rimjhimbhadani@gmail.com) | [My Blog]() | [GitHub](https://github.com/Rimjhim28) | [LinkedIn](https://www.linkedin.com/in/rimjhim-bhadani-2a7b60140/) | GSoC 2018 Proposal Link? | GSoC 2018 Finalized Timeline Link?
 
 ### Weekly Status Report for Week 1
 
