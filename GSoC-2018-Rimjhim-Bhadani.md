@@ -2,15 +2,7 @@
 
 ## Work Hours
 
-| Days  | Hours (IST) | Meeting | Tool |
-| ----- | ----------- | ------- | ---- |
-| Monday  | 10:00 - 18:00  | N/A | Slack |
-| Tuesday  | 10:00 - 18:00 | N/A | Slack |
-| Wednesday  | 10:00 - 18:00 | N/A | Slack |
-| Thursday  | 10:00 - 18:00 | Team Meeting | Zoom, Slack |
-| Friday  | 10:00 - 18:00 | 1:1 MentorName (every 2 weeks) | Google Hangouts, Slack |
-| Saturday  | 10:00 - 18:00 | ALL Teams Meeting | Zoom, Slack |
-| Sunday  | 10:00 - 18:00 | N/A | Slack |
+TBD
 
 ## Short Bio
 
