@@ -2,7 +2,16 @@
 
 ## Work Hours
 
-TBD
+| Days      | Hours (IST) | Meeting | Tool  |
+| --------- | ----------- | ------- | ----- |
+| Monday    | TBD         |         | Slack, TBD |
+| Tuesday   | TBD         |         | Slack, TBD |
+| Wednesday | TBD         |         | Slack, TBD |
+| Thursday  | TBD         | Team Meeting | Zoom, Slack |
+| Friday    | TBD         |         | Slack, TBD |
+| Saturday  | TBD         |         | Slack, TBD |
+| Sunday    | TBD         |         | Slack, TBD |
+
 
 ## Short Bio
 
