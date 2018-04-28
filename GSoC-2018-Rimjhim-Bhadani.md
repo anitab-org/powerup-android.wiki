@@ -10,7 +10,7 @@ I am a second year B.Tech student.
 
 ## Profile Links
 
-[Gmail](mailto:rimjhimbhadani@gmail.com) | [My Blog]() | [GitHub](https://github.com/Rimjhim28) | [LinkedIn](https://www.linkedin.com/in/rimjhim-bhadani-2a7b60140/) | [GSoC 2018 Proposal Link](https://docs.google.com/document/d/1Gj1N0sXhOywQRqbm0c7QvyoDme4AHln_QAusfZUY6sg/edit?usp=sharing) | GSoC 2018 Finalized Timeline Link?
+[Gmail](mailto:rimjhimbhadani@gmail.com) | [My Blog](https://medium.com/@rimjhimbhadani) | [GitHub](https://github.com/Rimjhim28) | [LinkedIn](https://www.linkedin.com/in/rimjhim-bhadani-2a7b60140/) | [GSoC 2018 Proposal Link](https://docs.google.com/document/d/1Gj1N0sXhOywQRqbm0c7QvyoDme4AHln_QAusfZUY6sg/edit?usp=sharing) | GSoC 2018 Finalized Timeline Link?
 
 ### Weekly Status Report for Week 1
 
