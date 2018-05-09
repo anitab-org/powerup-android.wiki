@@ -65,16 +65,16 @@ On time
 
 **What have you accomplished this week (list specific items accomplished)?**
 
-1.Went through the merged design changes by Debanjana during Outreachy
-2.Created and shared the spreadsheet for required design elements
-3.Scheduled 1:1 meeting with Debanjana on May 5
-4.Asked for review from the mentors for the pending PRs
-5.Created folder to keep a track on scrum check ins
-6.Created a document to keep a track of published blogs
-7.Created a spreadsheet to keep a track of issues and PRs that I am working on
-8.Resolved issues #969, #1069, #1044
-9.1:1 meeting with Debanjana and Thisum
-10.Attended Team building session
+1. Went through the merged design changes by Debanjana during Outreachy
+2. Created and shared the spreadsheet for required design elements
+3. Scheduled 1:1 meeting with Debanjana on May 5
+4. Asked for review from the mentors for the pending PRs
+5. Created folder to keep a track on scrum check ins
+6. Created a document to keep a track of published blogs
+7. Created a spreadsheet to keep a track of issues and PRs that I am working on
+8. Resolved issues #969, #1069, #1044
+9. 1:1 meeting with Debanjana and Thisum
+10. Attended Team building session
 
 
 **What issues or roadblocks have you encountered this week?**
@@ -95,9 +95,9 @@ N/A
 
 **What do you plan to accomplish next week?**
 
-1.Design mock screens for mini games
-2.Look for required design elements
-3.Finalize the mini games
+1. Design mock screens for mini games
+2. Look for required design elements
+3. Finalize the mini games
 
 **How does your progress compare to your project schedule?**
 
