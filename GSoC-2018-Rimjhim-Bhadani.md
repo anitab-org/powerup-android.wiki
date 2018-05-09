@@ -2,15 +2,15 @@
 
 ## Work Hours
 
-| Days      | Hours (IST) | Meeting | Tool  |
+| Days      | Hours (IST)  (UTC + 5:30)| Meeting | Tool  |
 | --------- | ----------- | ------- | ----- |
-| Monday    | TBD         |         | Slack, TBD |
-| Tuesday   | TBD         | Team Meeting | Slack, Zoom |
-| Wednesday | TBD         |         | Slack, TBD |
-| Thursday  | TBD         |         | Slack, TBD |
-| Friday    | TBD         |         | Slack, TBD |
-| Saturday  | TBD         |         | Slack, TBD |
-| Sunday    | TBD         |         | Slack, TBD |
+| Monday    | 8.00 PM - 1.00 AM |Scrum Check in 9.00 PM| Slack |
+| Tuesday   | 8.00 PM - 1.00 AM | Team Meeting 9.30 PM | Zoom |
+| Wednesday | 8.00 PM - 1.00 AM | Scrum Check in 9.00 PM | Slack |
+| Thursday  | 8.00 PM - 1.00 AM |N/A| Slack, TBD |
+| Friday    | 8.00 PM - 1.00 AM | Scrum Check in 9.00 PM | Slack |
+| Saturday  | 8.00 PM - 1.00 AM |N/A| Slack, TBD |
+| Sunday    | 8.00 PM - 1.00 AM |N/A| Slack, TBD |
 
 
 ## Short Bio
@@ -35,7 +35,7 @@ I am a second year B.Tech student.
 
 **What issues or roadblocks have you encountered this week?**
 
-Time management is becoming a major issue since my examinations have started ad I have to prepare for that as well.
+Time management is becoming a major issue since I have to prepare for examinations.
 
 **Have they been resolved, and if so, how?**
 
@@ -61,7 +61,51 @@ No.
 On time
 
 ***
-### Weekly Status Report for Week 2
+### Weekly Status Report for Week 2 (Community Bonding )
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1.Went through the merged design changes by Debanjana during Outreachy
+2.Created and shared the spreadsheet for required design elements
+3.Scheduled 1:1 meeting with Debanjana on May 5
+4.Asked for review from the mentors for the pending PRs
+5.Created folder to keep a track on scrum check ins
+6.Created a document to keep a track of published blogs
+7.Created a spreadsheet to keep a track of issues and PRs that I am working on
+8.Resolved issues #969, #1069, #1044
+9.1:1 meeting with Debanjana and Thisum
+10.Attended Team building session
+
+
+**What issues or roadblocks have you encountered this week?**
+
+N/A
+
+**Have they been resolved, and if so, how?**
+
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+1.Design mock screens for mini games
+2.Look for required design elements
+3.Finalize the mini games
+
+**How does your progress compare to your project schedule?**
+
+On time.
+
+***
+
+### Weekly Status Report for Week 3 
 
 **What have you accomplished this week (list specific items accomplished)?**
 
@@ -92,8 +136,7 @@ TBD
 TBD
 
 ***
-
-### Weekly Status Report for Week 3 
+### Weekly Status Report for Week 1 ( Phase 1)
 
 **What have you accomplished this week (list specific items accomplished)?**
 
