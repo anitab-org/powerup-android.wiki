@@ -105,35 +105,46 @@ On time.
 
 ***
 
-### Weekly Status Report for Week 3 
+### Weekly Status Report for Week 3 ( Community Bonding )
 
 **What have you accomplished this week (list specific items accomplished)?**
 
-TBD
+1. Fixed issues in pending PRs
+2. Shared a doc on slack channel to get feedback
+3. Updated the points distribution in scenario dialogues
+4. Attended Weekly meeting
+5. Prioritized items and finalized the timeline
+6. 1:1 meeting with Jeanna
+7. Created mockups for the mini games
+8. Revised the proposed scenario dialogues
+9. Attended GSoC Happy Hour (May 11th)
+10. Shared blog post on community bonding 
 
 **What issues or roadblocks have you encountered this week?**
 
-TBD
+N/A
 
 **Have they been resolved, and if so, how?**
 
-TBD
+N/A
 
 **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
 
-TBD
+N/A
 
 **Is further assistance necessary to resolve existing issues?**
 
-TBD
+N/A
 
 **What do you plan to accomplish next week?**
 
-TBD
+1. Create mockups for PreGame Setup
+2. Create xml layouts for Pregame Setup
+3. Develop pseudo codes for PreGame Setup
 
 **How does your progress compare to your project schedule?**
 
-TBD
+On time.
 
 ***
 ### Weekly Status Report for Week 1 ( Phase 1)
