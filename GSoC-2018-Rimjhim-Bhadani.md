@@ -151,31 +151,35 @@ On time.
 
 **What have you accomplished this week (list specific items accomplished)?**
 
-TBD
+1. Sent PR for mapping of dummy data for new scenarios. [#1131](https://github.com/systers/powerup-android/pull/1131)
+2. Prepared mock up for PreGame Setup and shared with community
+3. Sent PR for initial screen of PreGame Setup. [#1136](https://github.com/systers/powerup-android/pull/1136)
+4. Moved the required design elements from google drive to working branch
 
 **What issues or roadblocks have you encountered this week?**
 
-TBD
+My end sem exams are starting from May 22. I am facing difficulty in managing time for work and exam preparations.
 
 **Have they been resolved, and if so, how?**
 
-TBD
+Partially. I have divided the time for work and studiesand have prioritized the tasks that are needed to be completed.
 
 **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
 
-TBD
+No.
 
 **Is further assistance necessary to resolve existing issues?**
 
-TBD
+No.
 
 **What do you plan to accomplish next week?**
 
-TBD
+1. Work on pseudo codes for PreGame Setup
+2. Exam preparation
 
 **How does your progress compare to your project schedule?**
 
-TBD
+On time.
 
 ***
 ***
