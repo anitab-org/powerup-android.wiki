@@ -187,31 +187,38 @@ On time.
 
 **What have you accomplished this week (list specific items accomplished)?**
 
-TBD
+1. Attended the weekly meeting
+2. Shared a doc for steps to create functionality for PreGame Setup on project channel
+3. Duplicated the issue for PreGame Setup on iOS repo
 
 **What issues or roadblocks have you encountered this week?**
 
-TBD
+The pre existing robolectric tests are not passing on my machine. Seems like something is wrong with the configurations but haven't been able to resolve it.
+My end semester examinations are going on so managing time has become very much difficult.
 
 **Have they been resolved, and if so, how?**
 
-TBD
+Partially. 
+As Debanjana suggested, I have created an issue on robolectric repo for the error I am getting. Hoping to get some help from there.
+I have prioritised the tasks and have divided the time between study and work.
 
 **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
 
-TBD
+Yes. The robolectric issue isn't resolved yet.
+End sem exam will end on May 31.
 
 **Is further assistance necessary to resolve existing issues?**
 
-TBD
+Yes. 
 
 **What do you plan to accomplish next week?**
 
-TBD
+1.Complete the work left due to examinations
+2.Add functionality to the pregame setup
 
 **How does your progress compare to your project schedule?**
 
-TBD
+On time
 
 ***
 ***
