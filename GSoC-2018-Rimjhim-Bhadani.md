@@ -4,13 +4,13 @@
 
 | Days      | Hours (IST)  (UTC + 5:30)| Meeting | Tool  |
 | --------- | ----------- | ------- | ----- |
-| Monday    | 8.00 PM - 1.00 AM |Scrum Check in 9.00 PM| Slack |
-| Tuesday   | 8.00 PM - 1.00 AM | Team Meeting 9.30 PM | Zoom |
-| Wednesday | 8.00 PM - 1.00 AM | Scrum Check in 9.00 PM | Slack |
-| Thursday  | 8.00 PM - 1.00 AM |N/A| Slack, TBD |
-| Friday    | 8.00 PM - 1.00 AM | Scrum Check in 9.00 PM | Slack |
-| Saturday  | 8.00 PM - 1.00 AM |N/A| Slack, TBD |
-| Sunday    | 8.00 PM - 1.00 AM |N/A| Slack, TBD |
+| Monday    | 8.00 AM - 1.00 PM |Scrum Check in 9.00 PM| Slack |
+| Tuesday   | 8.00 AM - 1.00 PM | Team Meeting 9.30 PM | Zoom |
+| Wednesday | 8.00 AM - 1.00 PM | Scrum Check in 9.00 PM | Slack |
+| Thursday  | 8.00 AM - 1.00 PM |N/A| Slack, TBD |
+| Friday    | 8.00 AM - 1.00 PM | Scrum Check in 9.00 PM | Slack |
+| Saturday  | 8.00 AM - 1.00 PM |N/A| Slack, TBD |
+| Sunday    | 8.00 AM - 1.00 PM |N/A| Slack, TBD |
 
 
 ## Short Bio
@@ -226,31 +226,37 @@ On time
 
 **What have you accomplished this week (list specific items accomplished)?**
 
-TBD
+1. Included PreGame Setup in main flow of the app
+2. Created grid adapter to populate the grid view for different NPCs
+3. Created code for initial screen such that the main screen for pregame setup modifies according to the choice
+
 
 **What issues or roadblocks have you encountered this week?**
 
-TBD
+Some unfamiliarity with grid adapter made coding the functionality a bit difficult than expected
 
 **Have they been resolved, and if so, how?**
 
-TBD
+1. I read through official documentation to get the concepts clear.
+2. I asked certain doubts on community channel and got help from other community members.
 
 **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
 
-TBD
+No.
 
 **Is further assistance necessary to resolve existing issues?**
 
-TBD
+No.
 
 **What do you plan to accomplish next week?**
 
-TBD
+1. Provide proper functionality to PreGameSetup
+2. Develop robolectric tests
+3. Cover the lag due to examinations
 
 **How does your progress compare to your project schedule?**
 
-TBD
+Lagging in developing tests due to the runtime exception I am facing and end sem examinations (now over)
 
 ***
 ***
