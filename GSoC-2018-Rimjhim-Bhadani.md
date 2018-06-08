@@ -264,6 +264,41 @@ Lagging in developing tests due to the runtime exception I am facing and end sem
 
 **What have you accomplished this week (list specific items accomplished)?**
 
+1. Save user chosen NPCs to database
+2. Update the game activity according to chosen options
+3. Worked with mentors to get them updated on the work done
+4. Developed JUnit tests for the new code
+
+**What issues or roadblocks have you encountered this week?**
+
+1. Lack of experience with JUnit testing 
+
+**Have they been resolved, and if so, how?**
+
+Yes. I went through the documentation and went through the tuitorials.
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+No.
+
+**Is further assistance necessary to resolve existing issues?**
+
+Mentor's feedback on tests written so that I can make them more detailed and increase test cases
+
+**What do you plan to accomplish next week?**
+
+Rectify the UI according to the feedback on Weekly meeting
+
+**How does your progress compare to your project schedule?**
+
+On time.
+
+***
+***
+### Weekly Status Report for Week 1 ( Phase 2)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
 TBD
 
 **What issues or roadblocks have you encountered this week?**
