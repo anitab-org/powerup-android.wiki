@@ -295,7 +295,114 @@ On time.
 
 ***
 ***
-### Weekly Status Report for Week 1 ( Phase 2)
+### Weekly Status Report for Week 5
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Send PRs after first feedback for PreGame Setup
+2. Gave a demo of PreGame Setup in Weekly Project Meeting
+3. Updated the PreGame Setup screen according to feedback recieved
+4. Created JUnit tests for PreGame Setup
+5. Updated all the sent PRs and resolved conflicts
+6. Shared a document mini games to get feedback from the community
+7. 1:1 with May
+8. 1:1 with Thisum
+
+**What issues or roadblocks have you encountered this week?**
+
+I had to work on the PreGame Setup for third time to modify the work according to the feedbacks.
+
+**Have they been resolved, and if so, how?**
+
+Yes. I have already modified the things accorging to feedback. I had to work much more than my expected working hours to keep up to the timeline.
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+No.
+I have shared all my further action items early on the community channel. So that the mentors and other members can provide a feedback beforehand.
+
+**Is further assistance necessary to resolve existing issues?**
+
+No.
+
+**What do you plan to accomplish next week?**
+
+1. Create xml layouts for mini game 1
+2. Create xml layouts for mini game 2
+3. Write tests for mini game 1
+4. Write tests for mini game 2
+
+**How does your progress compare to your project schedule?**
+
+On time
+
+***
+***
+### Weekly Status Report for Week 6
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+TBD
+
+**What issues or roadblocks have you encountered this week?**
+
+TBD
+
+**Have they been resolved, and if so, how?**
+
+TBD
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+TBD
+
+**Is further assistance necessary to resolve existing issues?**
+
+TBD
+
+**What do you plan to accomplish next week?**
+
+TBD
+
+**How does your progress compare to your project schedule?**
+
+TBD
+
+***
+***
+### Weekly Status Report for Week 7
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+TBD
+
+**What issues or roadblocks have you encountered this week?**
+
+TBD
+
+**Have they been resolved, and if so, how?**
+
+TBD
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+TBD
+
+**Is further assistance necessary to resolve existing issues?**
+
+TBD
+
+**What do you plan to accomplish next week?**
+
+TBD
+
+**How does your progress compare to your project schedule?**
+
+TBD
+
+***
+***
+### Weekly Status Report for Week 8
 
 **What have you accomplished this week (list specific items accomplished)?**
 
