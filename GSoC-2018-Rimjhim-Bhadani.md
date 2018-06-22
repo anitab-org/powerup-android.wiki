@@ -342,31 +342,35 @@ On time
 
 **What have you accomplished this week (list specific items accomplished)?**
 
-TBD
+1. Completed the xml layouts (tutorial screen, main screen, game end screen) for mini game 1
+2. Completed the xml layouts (tutorial screen, main screen, game end screen) for mini game 2
+3. Completed the JUnit tests for mini game 1 - Since I am following TDD the tests are not failing currently.
+4. Completed the JUnit tests for mini game 2 - Since I am following TDD the tests are not failing currently.
 
 **What issues or roadblocks have you encountered this week?**
 
-TBD
+Since I am not much famaliar with JUnit testing and TDD, I am facing problems to develop tests
 
 **Have they been resolved, and if so, how?**
 
-TBD
+Partially. I have started reading tutorials and develop tests according to the examples
 
 **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
 
-TBD
+Yes, they stilll exist.
+Online tutorials helped
 
 **Is further assistance necessary to resolve existing issues?**
 
-TBD
+Mentors reviews and helps to develop tests would be very helpful
 
 **What do you plan to accomplish next week?**
 
-TBD
+Work on full development for mini game 2
 
 **How does your progress compare to your project schedule?**
 
-TBD
+On time.
 
 ***
 ***
