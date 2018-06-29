@@ -357,7 +357,7 @@ Partially. I have started reading tutorials and develop tests according to the e
 
 **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
 
-Yes, they stilll exist.
+Yes, they still exist.
 Online tutorials helped
 
 **Is further assistance necessary to resolve existing issues?**
@@ -378,31 +378,37 @@ On time.
 
 **What have you accomplished this week (list specific items accomplished)?**
 
-TBD
+1. Completed the development ( tutorial screen, main screen, game completion screen ) of mini-game 1 - Kill the Virus
+2. Resolved conflicts on previous PRs
+3. Attended 1:1 with Thisum
+4. Attended 1:1 with Jeanna
+5. Attended project weekly meeting
+6. Attended Community Open Session 
 
 **What issues or roadblocks have you encountered this week?**
 
-TBD
+I had to resolve conflicts on PRs multiple times because of large number of unmerged PRs.
 
 **Have they been resolved, and if so, how?**
 
-TBD
+Yes, the issue has been resolved. A regular review from mentors helped in getting rid of large number of PRs.
+Also we decided to use github to resolve smaller conflicts that saved a lot of time.
 
 **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
 
-TBD
+No.
 
 **Is further assistance necessary to resolve existing issues?**
 
-TBD
+No.
 
 **What do you plan to accomplish next week?**
 
-TBD
+Complete the development of mini game 2
 
 **How does your progress compare to your project schedule?**
 
-TBD
+On time.
 
 ***
 ***
