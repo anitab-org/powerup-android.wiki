@@ -416,6 +416,138 @@ On time.
 
 **What have you accomplished this week (list specific items accomplished)?**
 
+1. Completed the development of mini game 2 ( Memory Match )
+2. Attended the project weekly meeting
+3. Modified the developed mini games further according to the feedbacks
+4. Published blog post on week 7
+5. Attended 1:1 with Jeanna
+
+**What issues or roadblocks have you encountered this week?**
+
+Nothing
+
+**Have they been resolved, and if so, how?**
+
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+N/A
+
+**How does your progress compare to your project schedule?**
+
+On time.
+
+***
+***
+### Weekly Status Report for Week 9
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+TBD
+
+**What issues or roadblocks have you encountered this week?**
+
+TBD
+
+**Have they been resolved, and if so, how?**
+
+TBD
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+TBD
+
+**Is further assistance necessary to resolve existing issues?**
+
+TBD
+
+**What do you plan to accomplish next week?**
+
+TBD
+
+**How does your progress compare to your project schedule?**
+
+TBD
+
+***
+***
+### Weekly Status Report for Week 10
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+TBD
+
+**What issues or roadblocks have you encountered this week?**
+
+TBD
+
+**Have they been resolved, and if so, how?**
+
+TBD
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+TBD
+
+**Is further assistance necessary to resolve existing issues?**
+
+TBD
+
+**What do you plan to accomplish next week?**
+
+TBD
+
+**How does your progress compare to your project schedule?**
+
+TBD
+
+***
+***
+### Weekly Status Report for Week 11
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+TBD
+
+**What issues or roadblocks have you encountered this week?**
+
+TBD
+
+**Have they been resolved, and if so, how?**
+
+TBD
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+TBD
+
+**Is further assistance necessary to resolve existing issues?**
+
+TBD
+
+**What do you plan to accomplish next week?**
+
+TBD
+
+**How does your progress compare to your project schedule?**
+
+TBD
+
+***
+***
+### Weekly Status Report for Week 12
+
+**What have you accomplished this week (list specific items accomplished)?**
+
 TBD
 
 **What issues or roadblocks have you encountered this week?**
