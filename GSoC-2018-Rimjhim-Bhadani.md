@@ -452,126 +452,35 @@ On time.
 
 **What have you accomplished this week (list specific items accomplished)?**
 
-TBD
+Developed Session Manager for mini game 1 and 2
+Developed Map, Store and Game Activity for level 2
+Attended 2 project meetings to give the demo of above specified works
+1:1 with infra student to discuss about merging the branches
+1:1 with May 
+Developed layout for main screen of mini game 3
 
 **What issues or roadblocks have you encountered this week?**
 
-TBD
+I had problems while developing the game activity for level 2. High School avatar developed during Outreachy was to be used here but since all the design elements had sizes depending on middle school avatar none of them were actually fitting the high school version.
 
 **Have they been resolved, and if so, how?**
 
-TBD
+I brought up the topic during team meeting. One of the mentors, Debanjana provided me with resized design elements
 
 **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
 
-TBD
+No
 
 **Is further assistance necessary to resolve existing issues?**
 
-TBD
+No
 
 **What do you plan to accomplish next week?**
 
-TBD
+Develop layouts and functionality for mini game 3.
 
 **How does your progress compare to your project schedule?**
 
-TBD
-
-***
-***
-### Weekly Status Report for Week 10
-
-**What have you accomplished this week (list specific items accomplished)?**
-
-TBD
-
-**What issues or roadblocks have you encountered this week?**
-
-TBD
-
-**Have they been resolved, and if so, how?**
-
-TBD
-
-**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
-
-TBD
-
-**Is further assistance necessary to resolve existing issues?**
-
-TBD
-
-**What do you plan to accomplish next week?**
-
-TBD
-
-**How does your progress compare to your project schedule?**
-
-TBD
-
-***
-***
-### Weekly Status Report for Week 11
-
-**What have you accomplished this week (list specific items accomplished)?**
-
-TBD
-
-**What issues or roadblocks have you encountered this week?**
-
-TBD
-
-**Have they been resolved, and if so, how?**
-
-TBD
-
-**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
-
-TBD
-
-**Is further assistance necessary to resolve existing issues?**
-
-TBD
-
-**What do you plan to accomplish next week?**
-
-TBD
-
-**How does your progress compare to your project schedule?**
-
-TBD
-
-***
-***
-### Weekly Status Report for Week 12
-
-**What have you accomplished this week (list specific items accomplished)?**
-
-TBD
-
-**What issues or roadblocks have you encountered this week?**
-
-TBD
-
-**Have they been resolved, and if so, how?**
-
-TBD
-
-**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
-
-TBD
-
-**Is further assistance necessary to resolve existing issues?**
-
-TBD
-
-**What do you plan to accomplish next week?**
-
-TBD
-
-**How does your progress compare to your project schedule?**
-
-TBD
+On time
 
 ***
