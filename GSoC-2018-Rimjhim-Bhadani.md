@@ -452,12 +452,12 @@ On time.
 
 **What have you accomplished this week (list specific items accomplished)?**
 
-Developed Session Manager for mini game 1 and 2
-Developed Map, Store and Game Activity for level 2
-Attended 2 project meetings to give the demo of above specified works
-1:1 with infra student to discuss about merging the branches
-1:1 with May 
-Developed layout for main screen of mini game 3
+1. Developed Session Manager for mini game 1 and 2
+2. Developed Map, Store and Game Activity for level 2
+3. Attended 2 project meetings to give the demo of above specified works
+4. 1:1 with infra student to discuss about merging the branches
+5. 1:1 with May 
+6. Developed layout for main screen of mini game 3
 
 **What issues or roadblocks have you encountered this week?**
 
