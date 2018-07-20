@@ -484,3 +484,41 @@ Develop layouts and functionality for mini game 3.
 On time
 
 ***
+***
+### Weekly Status Report for Week 10
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1.Added functionality and unit tests to mini game 3 - Save blood
+2.Attended project meeting and demoed the game to get feedbacks’
+3.Attached the session managers to all the mini games to handle cases
+4.Shared mock UI for progress bar on community channel
+5.Went through infra changes and reported errors
+6.Duplicated the new features as issues on iOS repo
+
+**What issues or roadblocks have you encountered this week?**
+
+Nothing
+
+**Have they been resolved, and if so, how?**
+
+n/a
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+n/a
+
+**Is further assistance necessary to resolve existing issues?**
+
+n/a
+
+**What do you plan to accomplish next week?**
+
+Make myself familiar with changes on infra part so that new code uses Room library and MVP
+
+**How does your progress compare to your project schedule?**
+
+Ahead of time.
+
+***
+
