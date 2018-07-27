@@ -526,20 +526,20 @@ Ahead of time.
 
 **What have you accomplished this week (list specific items accomplished)?**
 
-1.Attended the project weekly meeting
-2.1:1 with Thisum
-3.1:1 with May
-4.Worked on progress bars and modified it according to the feedbacks in weekly meeting
-5.Fixed the existing issues infra code
-6.Refactored the whole of new code to match the changes in infra work
+1. Attended the project weekly meeting
+2. 1:1 with Thisum
+3. 1:1 with May
+4. Worked on progress bars and modified it according to the feedbacks in weekly meeting
+5. Fixed the existing issues infra code
+6. Refactored the whole of new code to match the changes in infra work
 
 **What issues or roadblocks have you encountered this week?**
 
-Changing the new code to match the infra changes was very challenging with tons of crashes and errors in the beginning but with community help and advices, I was able to complete the task successfully.
+Changing the new code to match the infra changes was very challenging with tons of crashes and errors in the beginning but with community help and advice, I was able to complete the task successfully.
 
 **Have they been resolved, and if so, how?**
 
-Yes! I went through all the concepts and changes. For some issues I contacted Anamika, wha was responsible to update the code structure.
+Yes! I went through all the concepts and changes. For some issues, I contacted Anamika, who was responsible to update the code structure.
 
 **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
 
