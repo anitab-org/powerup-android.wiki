@@ -558,3 +558,40 @@ Create a proper level transition using Cady’s tool.
 On time.
 
 ***
+***
+### Weekly Status Report for Week 12
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Attended the project weekly meeting
+2. Completed the level transition screen
+3. Completed the documentation
+4. Created issues for new features on iOS repo
+5. Sent PRs to fix existing issues
+
+**What issues or roadblocks have you encountered this week?**
+
+As planned before, I was supposed to use scenario sequence tool designed by Cady for level transition, but since the required activities to animate elements using JSON was is created yet, I was not able tro use it.
+
+**Have they been resolved, and if so, how?**
+
+Yes. I had to code all the animations by myself on Android Studio.
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/a
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/a
+
+**What do you plan to accomplish next week?**
+
+1.Add background music to mini games
+2.Find and fix errors.
+
+**How does your progress compare to your project schedule?**
+
+On time.
+
+***
