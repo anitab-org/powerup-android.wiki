@@ -587,8 +587,8 @@ N/a
 
 **What do you plan to accomplish next week?**
 
-1.Add background music to mini games
-2.Find and fix errors.
+1. Add background music to mini games
+2. Find and fix errors.
 
 **How does your progress compare to your project schedule?**
 
